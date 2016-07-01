@@ -1,1 +1,1 @@
-## # Welcome to the cMDTBuildLab project!
+## Welcome to the cMDTBuildLab project!
