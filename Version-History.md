@@ -1,3 +1,8 @@
+### v0.4.0
+* Fix example script to use with Pull server
+* Bugfix: used devcon.exe from Windows Driver Kit 8.1 Update 1 for Windows 2012 R2 Hyper-V host
+* Disable windows autoupdate feature for updates with WSUS
+
 ### v0.3.0
 * Update Silverlight to 5.1.50709.0
 * Update source files to Windows EOL (CRLF)
