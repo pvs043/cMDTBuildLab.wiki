@@ -2,6 +2,7 @@
 * Fix example script to use with Pull server
 * Bugfix: used devcon.exe 2002 (it's work)
 * Disable windows autoupdate feature for updates with WSUS
+* Change access rights to MDTBuildLab$ share to Everyone
 
 ### v0.3.0
 * Update Silverlight to 5.1.50709.0
