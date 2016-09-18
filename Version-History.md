@@ -1,6 +1,6 @@
 ### v0.4.0
 * Fix example script to use with Pull server
-* Bugfix: used devcon.exe from Windows Driver Kit 8.1 Update 1 for Windows 2012 R2 Hyper-V host
+* Bugfix: used devcon.exe 2002 (it's work)
 * Disable windows autoupdate feature for updates with WSUS
 
 ### v0.3.0
