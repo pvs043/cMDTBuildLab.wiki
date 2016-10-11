@@ -1,3 +1,11 @@
+### v0.5.0
+* Update CleanupBeforeSysprep script
+* Add cMDTBuildPackage resource
+* Update to xSmbShare 2.0.0.0
+* Update Windows 2016 TP5 to Windows 2016
+* Update Packages version for Windows 10 and Windows 2016 (October 2016)
+* Rewrite cMDTBuildUpdateBootImage DSC resource
+
 ### v0.4.0
 * Fix example script to use with Pull server
 * Bugfix: used devcon.exe 2002 (it's work)
