@@ -1,3 +1,11 @@
+### v0.6.0
+ * Implemented oflline remove Windows 8.1/10 default applications
+ * Remove .NET Framework 3.5 dependency
+ * Fix bug with Configure Keyboard Toggle
+ * Add Telnet client for Windows 2016
+ * Add Configure Firewall Rules Application
+ * Prompt password for MDTLocalAccount at configuration
+
 ### v0.5.0
 * Update CleanupBeforeSysprep script
 * Add cMDTBuildPackage resource
