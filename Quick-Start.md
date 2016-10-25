@@ -1,5 +1,3 @@
-# Quick Start
-
 You can use this module with a pull server, an SMB share or a local file repository. The following quick start example use a local file repository. We recommend that you create a Checkpoint/Snapshot of the test deployment server after the initial prerequisites and sourcefiles have been installed/copied.
 
 ## Prerequisites
