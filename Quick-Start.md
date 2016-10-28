@@ -37,7 +37,8 @@ Requirements:
    ```
 
 4. Run Powershell ISE as Administrator and edit CustomizeIniFiles section at file<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\Deploy_MDT_Server_ConfigurationData.pd1 for your WSUS configuration:<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\Deploy_MDT_Server_ConfigurationData.pd1<br>
+   for your WSUS configuration:<br>
    ``` cmd
    CustomizeIniFiles  = @(
        @{  
