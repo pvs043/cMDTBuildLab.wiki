@@ -9,7 +9,7 @@ Recommendations:
 * Windows Update Server (WSUS): WU01 (Windows 2012 R2 or above)
 
 Requirements:
-* Deployment server: MDT01 (Windows 2012 R2 or above)<br>
+* Deployment server: MDT01 (Windows 2012 R2 + WMF 5.0 or Windows 2016)<br>
     Disk C: - System<br>
     Disk E: - DATA<br>
     (Disk D: is used for Temp in Azure or Virtual DVD for on-premise deploy)
