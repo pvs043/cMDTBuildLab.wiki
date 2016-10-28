@@ -2,7 +2,7 @@ You can use this module with a pull server, an SMB share or a local file reposit
 
 ## Prerequisites
 
-cMDTBuildLab doesn't required full Active Directory infrastructure, but if you want easy create/update/build your images, with it build process will be much simpler.
+cMDTBuildLab doesn't required full Active Directory infrastructure, but for easy build your images it will be much simpler.
 
 Recommendations:
 * Domain Controller: DC01 (Windows 2012 R2 or above)
