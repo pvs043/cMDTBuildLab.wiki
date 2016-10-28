@@ -29,27 +29,15 @@ Requirements:
    * Windows2012R2
    * Windows2016
 
-3. Download updates:
-   * [Windows 7 SP1 convenience rollup] (https://blogs.technet.microsoft.com/windowsitpro/2016/05/17/simplifying-updates-for-windows-7-and-8-1/): [KB3020369 x64/x86] (http://catalog.update.microsoft.com/v7/site/Search.aspx?q=3020369) and [KB3125574 x64/x86] (http://catalog.update.microsoft.com/v7/site/Search.aspx?q=3125574).
-   * [Cumulative update for Windows 10 Version 1607 and Windows Server 2016: October 11, 2016] (https://support.microsoft.com/en-us/kb/3194798): [KB3194798 x64/x86] (http://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB3194798).
-
-4. Copy this updates to subfolders under E:\Source:
-   * Update for Windows 7 (KB3020369)
-   * Update for Windows 7 (KB3125574)
-   * Update for Windows 7 for x64-based Systems (KB3020369)
-   * Update for Windows 7 for x64-based Systems (KB3125574)
-   * Cumulative Update for Windows 10 Version 1607 (KB3194798)
-   * Cumulative Update for Windows 10 Version 1607 for x64-based Systems (KB3194798)
-
-5. Install modules on the deployment server MDT01:<p>
+3. Install modules on the deployment server MDT01:<p>
    ```powershell
    install-module -Name xSmbShare
    install-module -Name cNtfsAccessControl
    install-module -Name cMDTBuildLab
    ```
 
-6. Run Powershell ISE as Administrator and edit CustomizeIniFiles section at file<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\Deploy_MDT_Server_ConfigurationData.pd1:<br>
+4. Run Powershell ISE as Administrator and edit CustomizeIniFiles section at file<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\Deploy_MDT_Server_ConfigurationData.pd1 for your WSUS configuration:<br>
    ``` cmd
    CustomizeIniFiles  = @(
        @{  
@@ -65,8 +53,8 @@ Requirements:
    )
    ```
 
-7. Open file<br>
+5. Open file<br>
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\Deploy_MDT_Server.ps1
 
-8. Press F5 to run the script. It will take approximately 40 min (Depending on internet capacity and virtualization hardware). The server will reboot ones during this process.
+6. Press F5 to run the script. It will take approximately 40 min (Depending on internet capacity and virtualization hardware). The server will reboot ones during this process.
 
