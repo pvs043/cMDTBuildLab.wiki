@@ -1,3 +1,8 @@
+### v0.7.0
+ * Remove plaint text password from configuration
+ * Download Windows 7 SP1 Convenience Rollup and Cumulative Update for Windows 10 with cMDTBuildPrereqs DSC resource
+ * Update Documentation
+
 ### v0.6.0
  * Implemented oflline remove Windows 8.1/10 default applications
  * Remove .NET Framework 3.5 dependency
