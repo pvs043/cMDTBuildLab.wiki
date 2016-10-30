@@ -1,4 +1,4 @@
-### v0.7.0
+### v0.7.0 (2016-10-30)
  * Remove plaint text password from configuration
  * Download OS Packages with cMDTBuildPrereqs DSC resource
  * Add Download_MDT_Prereqs script for preparation of the MDT server which is switched-off from the Internet
@@ -6,7 +6,7 @@
  * Offline install Windows Update Client for Windows 7 (March 2016) - [KB3138612](https://support.microsoft.com/en-us/kb/3138612)
  * Update Documentation
 
-### v0.6.0
+### v0.6.0 (2016-10-23)
  * Implemented oflline remove Windows 8.1/10 default applications
  * Remove .NET Framework 3.5 dependency
  * Fix bug with Configure Keyboard Toggle
@@ -14,7 +14,7 @@
  * Add Configure Firewall Rules Application
  * Prompt password for MDTLocalAccount at configuration
 
-### v0.5.0
+### v0.5.0 (2016-10-13)
 * Update CleanupBeforeSysprep script
 * Add cMDTBuildPackage resource
 * Update to xSmbShare 2.0.0.0
@@ -22,19 +22,19 @@
 * Update Packages version for Windows 10 and Windows 2016 (October 2016)
 * Rewrite cMDTBuildUpdateBootImage DSC resource
 
-### v0.4.0
+### v0.4.0 (2016-09-15)
 * Fix example script to use with Pull server
 * Bugfix: used devcon.exe 2002 (it's work)
 * Disable windows autoupdate feature for updates with WSUS
 * Change access rights to MDTBuildLab$ share to Everyone
 
-### v0.3.0
+### v0.3.0 (2016-09-14)
 * Update Silverlight to 5.1.50709.0
 * Update source files to Windows EOL (CRLF)
 
-### v0.2.0
+### v0.2.0 (2016-09-02)
 * Add Suspend step for TS
 * Add support for APP-V 5.1 (Windows 7 / 8.1)
 
-### v0.1.0
+### v0.1.0 (2016-09-01)
 * Finish redesign from original cMDT module
