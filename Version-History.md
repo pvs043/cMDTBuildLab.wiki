@@ -2,6 +2,7 @@
  * Remove plaint text password from configuration
  * Download Windows 7 SP1 Convenience Rollup and Cumulative Update for Windows 10 with cMDTBuildPrereqs DSC resource
  * Add Download_MDT_Prereqs script for preparation of the MDT server which is switched-off from the Internet
+ * The list of prerequisites is taken out in a separate script cMDTBuildLabPrereqs.ps1
  * Update Documentation
 
 ### v0.6.0
