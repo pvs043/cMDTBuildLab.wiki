@@ -1,6 +1,6 @@
 ### v0.7.0
  * Remove plaint text password from configuration
- * Download Windows 7 SP1 Convenience Rollup and Cumulative Update for Windows 10 with cMDTBuildPrereqs DSC resource
+ * Download OS Packages with cMDTBuildPrereqs DSC resource
  * Add Download_MDT_Prereqs script for preparation of the MDT server which is switched-off from the Internet
  * The list of prerequisites is taken out in a separate script cMDTBuildLabPrereqs.ps1
  * Offline install Windows Update Client for Windows 7 (March 2016) - [KB3138612](https://support.microsoft.com/en-us/kb/3138612)
