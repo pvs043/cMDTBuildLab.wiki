@@ -57,5 +57,14 @@ Requirements:
 5. Open file<br>
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\Deploy_MDT_Server.ps1
 
-6. Press F5 to run the script. It will take approximately 40 min (Depending on internet capacity and virtualization hardware). The server will reboot ones during this process.
+6. Press F5 to run the script. It will take approximately 1 hour (Depending on internet capacity and virtualization hardware). The server will reboot ones during this process.
 
+7. Install [MDT 2013 Update 2](https://www.microsoft.com/en-us/download/details.aspx?id=50407) and [winReferenceFactory](https://www.powershellgallery.com/packages/winReferenceFactory) Powershell module on Hyper-V host.
+
+8. Edit winReferenceFactory.xml for your settings.
+
+9. In MDT console copy needed for build Task Sequences to REF subfolder.
+
+10. Run **New-AutoGenRefImages** command for start build process.
+
+You will be able to find the reference images in \\\MDTServer\MDTBuildLab$\Captures share.
