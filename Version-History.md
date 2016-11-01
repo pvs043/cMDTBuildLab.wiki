@@ -1,3 +1,6 @@
+### v0.7.1 (2016-11-01)
+ * Fix warning from PSSriptAnalyzer
+
 ### v0.7.0 (2016-10-30)
  * Remove plaint text password from configuration
  * Download OS Packages with cMDTBuildPrereqs DSC resource
