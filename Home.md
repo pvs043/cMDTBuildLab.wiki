@@ -14,6 +14,6 @@ After deploy and configure MDT server you are ready for build this Windows Refer
 For full automatic build process install [MDT 2013 Update 2](https://www.microsoft.com/en-us/download/details.aspx?id=50407) and [winReferenceFactory](https://www.powershellgallery.com/packages/winReferenceFactory) Powershell module on Hyper-V host and do this steps:
 * Edit winReferenceFactory.xml for your settings
 * In MDT console copy needed for build Task Sequences to REF subfolder
-* Run New-AutoGenRefImages for start
+* Run **New-AutoGenRefImages** for start
 
 You will be able to find new reference images in \\\MDTServer\MDTBuildLab$\Captures share.
