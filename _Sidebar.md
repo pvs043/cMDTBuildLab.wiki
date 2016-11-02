@@ -16,5 +16,5 @@
   * [cMDTBuildTaskSequence](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildTaskSequence)
   * [cMDTBuildTaskSequenceCustomize](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildTaskSequenceCustomize)
   * [cMDTBuildUpdateBootImage](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildUpdateBootImage)
-* [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Quick-Start)
+* [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Version-History)
 * [References](https://github.com/pvs043/cMDTBuildLab/wiki/References)
