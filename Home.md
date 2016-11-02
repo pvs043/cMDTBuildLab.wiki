@@ -15,5 +15,3 @@ For full automatic build process install [MDT 2013 Update 2](https://www.microso
 * Edit winReferenceFactory.xml for your settings
 * In MDT console copy needed for build Task Sequences to REF subfolder
 * Run **New-AutoGenRefImages** for start
-
-You will be able to find new reference images in \\\MDT01\MDTBuildLab$\Captures share.
