@@ -67,4 +67,4 @@ Requirements:
 
 10. Run **New-AutoGenRefImages** command for start build process.
 
-You will be able to find the reference images in \\\MDTServer\MDTBuildLab$\Captures share.
+You will be able to find the reference images in \\\MDT01\MDTBuildLab$\Captures share.
