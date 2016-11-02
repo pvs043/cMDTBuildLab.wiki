@@ -1,4 +1,4 @@
-## cMDTBuildLab DSC Module
+### cMDTBuildLab DSC Module
 
 * [Home](https://github.com/pvs043/cMDTBuildLab/wiki)
 * [Quick Start](https://github.com/pvs043/cMDTBuildLab/wiki/Quick-Start)
