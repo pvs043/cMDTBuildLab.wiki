@@ -16,3 +16,5 @@ For full automatic build process install [MDT 2013 Update 2](https://www.microso
 * In MDT console copy needed for build Task Sequences to REF subfolder
 * Run **New-AutoGenRefImages** for start build process
 * You will be able to find the reference images on MDT server share
+
+See [Quick Start](https://github.com/pvs043/cMDTBuildLab/wiki/Quick-Start) page for step-by-step instructions.
