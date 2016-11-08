@@ -3,3 +3,5 @@
 * [Building reference images like a boss] (http://deploymentresearch.com/Research/Post/357/Building-reference-images-like-a-boss/)<br>
 * [PowerShell is King: Building a Reference Image Factory] (https://deploymentbunny.com/2014/01/06/powershell-is-king-building-a-reference-image-factory/)<br>
 * [The battle begins - Building the perfect reference image for ConfigMgr 2012] (http://deploymentresearch.com/Research/Post/431/The-battle-begins-Building-the-perfect-reference-image-for-ConfigMgr-2012)
+* [cMDTBuildLab module on PowerShell Gallery] (https://www.powershellgallery.com/packages/cMDTBuildLab)
+* [winReferenceFactory module on PowerShell Gallery] (https://www.powershellgallery.com/packages/winReferenceFactory)
