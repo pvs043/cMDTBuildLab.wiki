@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/pvs043/cMDTBuildLab/wiki)
 * [Quick Start](https://github.com/pvs043/cMDTBuildLab/wiki/Quick-Start)
+* [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Version-History)
 * The DSC Resources:
   * [cMDTBuildApplication](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildApplication)
   * [cMDTBuildBootstrapIni](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildBootstrapIni)
@@ -16,5 +17,4 @@
   * [cMDTBuildTaskSequence](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildTaskSequence)
   * [cMDTBuildTaskSequenceCustomize](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildTaskSequenceCustomize)
   * [cMDTBuildUpdateBootImage](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildUpdateBootImage)
-* [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Version-History)
 * [References](https://github.com/pvs043/cMDTBuildLab/wiki/References)
