@@ -14,5 +14,6 @@ Script     0.7.0      cMDTBuildLab  {Import-MicrosoftDeploymentToolkitModule, ..
 ```
 * Uninstall old version(s):
 ``` powershell
-?
+Uninstall-Module -Name cMDTBuildLab -RequiredVersion 0.7.0
 ```
+
