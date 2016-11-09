@@ -1,7 +1,7 @@
 ## Update cMDTBuildLab module on MDT server
 * Download new version from PowerShell Gallery:
 ``` powershell
-Update cMDTBuildLab module -Verbose -Force
+Update-Module -Name cMDTBuildLab -Verbose -Force
 ```
 * Check list of installed modules at your MDT server:
 ``` powershell
