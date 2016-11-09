@@ -15,4 +15,6 @@ Script     0.7.0      cMDTBuildLab  {Import-MicrosoftDeploymentToolkitModule, ..
 ```powershell
 Uninstall-Module -Name cMDTBuildLab -RequiredVersion 0.7.0
 ```
-
+* Remove E:\MDTBuildLab folder
+* Remove any **old versions** of prerequisites at E:\Source (CU for Windows 10, SilverLight, etc)
+* Run DSC configuration script again!
