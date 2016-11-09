@@ -1,4 +1,8 @@
-* Download new version from PowerShell Gallery:
+* Remove current DSC configuration:
+```powershell
+Remove-DscConfigurationDocument -Stage Current
+```
+* Download new module version from PowerShell Gallery:
 ```powershell
 Update-Module -Name cMDTBuildLab -Verbose
 ```
@@ -16,5 +20,5 @@ Script     0.7.0      cMDTBuildLab  {Import-MicrosoftDeploymentToolkitModule, ..
 Uninstall-Module -Name cMDTBuildLab -RequiredVersion 0.7.0
 ```
 * Remove E:\MDTBuildLab folder
-* Delete any **old versions** of prerequisites at E:\Source (CU for Windows 10, SilverLight, etc). Follow up [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Version-History) for actual changes
-* Run DSC configuration script again!
+* Remove any **old versions** of prerequisites at E:\Source (CU for Windows 10, SilverLight, etc). Follow up the [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Version-History) for actual changes
+* Run DSC configuration script for build updated MDT share
