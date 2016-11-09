@@ -2,9 +2,7 @@
 
 * [Home](https://github.com/pvs043/cMDTBuildLab/wiki)
 * [Quick Start](https://github.com/pvs043/cMDTBuildLab/wiki/Quick-Start)
-
-<details>
-  <summary>cMDTBuildLab Resources</summary>
+* cMDTBuildLab Resources:
   * [cMDTBuildApplication](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildApplication)
   * [cMDTBuildBootstrapIni](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildBootstrapIni)
   * [cMDTBuildCustomize](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildCustomize)
@@ -18,7 +16,5 @@
   * [cMDTBuildTaskSequence](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildTaskSequence)
   * [cMDTBuildTaskSequenceCustomize](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildTaskSequenceCustomize)
   * [cMDTBuildUpdateBootImage](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildUpdateBootImage)
-</details>
-
 * [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Version-History)
 * [References](https://github.com/pvs043/cMDTBuildLab/wiki/References)
