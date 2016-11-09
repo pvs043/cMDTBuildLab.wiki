@@ -7,10 +7,12 @@ Update cMDTBuildLab module -Verbose -Force
 ``` powershell
 Get-Module -Name cMDTBuildLab -ListAvailable
     Directory: C:\Program Files\WindowsPowerShell\Modules
-ModuleType Version    Name          ExportedCommands                                                        
----------- -------    ----          ----------------                                                        
+ModuleType Version    Name          ExportedCommands
+---------- -------    ----          ----------------
 Script     0.7.2      cMDTBuildLab  {Import-MicrosoftDeploymentToolkitModule, ...
 Script     0.7.0      cMDTBuildLab  {Import-MicrosoftDeploymentToolkitModule, ...
 ```
 * Uninstall old version(s):
-
+``` powershell
+?
+```
