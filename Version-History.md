@@ -1,6 +1,6 @@
 ### v0.7.3 (unreleased)
  * Move documentation for DSC resources from Readme.md to [Wiki site](https://github.com/pvs043/cMDTBuildLab/wiki)
- * New documentation: [Update Module[(https://github.com/pvs043/cMDTBuildLab/wiki/Update-cMDTBuildLab-module-on-MDT-Server) istructions
+ * New documentation: [Update Module](https://github.com/pvs043/cMDTBuildLab/wiki/Update-cMDTBuildLab-module-on-MDT-Server) istructions
  * Return to Convenience rollup update for Windows 7 SP1 ([KB3125574](https://support.microsoft.com/en-us/kb/3125574))
  * Cumulative update for Windows 10 Version 1607 and Windows Server 2016: November 8, 2016 ([KB3200970](https://support.microsoft.com/en-us/kb/3200970))
 
