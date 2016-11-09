@@ -1,3 +1,7 @@
+### v0.7.3 (unreleased)
+ * Return to Convenience rollup update for Windows 7 SP1 (KB3125574)
+ * Cumulative update for Windows 10 Version 1607 and Windows Server 2016: November 8, 2016 (KB3200970)
+
 ### v0.7.2 (2016-11-01)
  * Fix warning from PSSriptAnalyzer
 
