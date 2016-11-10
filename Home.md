@@ -20,6 +20,6 @@ For full automatic build process install [MDT 2013 Update 2](https://www.microso
 See [Quick Start](https://github.com/pvs043/cMDTBuildLab/wiki/Quick-Start) page for step-by-step instructions.
 
 This project is constructed on the basis of developments of great enthusiasts of PowerShell and Windows build process:
-* [Peter Ericsson](https://github.com/djpericsson) - Base idea
-* [Mikael Nystrom](https://github.com/DeploymentBunny) - Great PowerShell scripts and examples
-* [Johan Arwidmark](https://www.linkedin.com/in/jarwidmark) - Step-By-Step instructions for build
+* (c) [Peter Ericsson](https://github.com/djpericsson) - Base idea
+* (c) [Mikael Nystrom](https://github.com/DeploymentBunny) - Great PowerShell scripts and examples
+* (c) [Johan Arwidmark](https://www.linkedin.com/in/jarwidmark) - Step-By-Step instructions for build
