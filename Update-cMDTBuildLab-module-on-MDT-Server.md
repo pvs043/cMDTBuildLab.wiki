@@ -2,6 +2,8 @@
 ```powershell
 Remove-DscConfigurationDocument -Stage Current
 ```
+* Close deployment share MDTBuildLab at MDT console
+
 * Download new module version from PowerShell Gallery:
 ```powershell
 Update-Module -Name cMDTBuildLab -Verbose
