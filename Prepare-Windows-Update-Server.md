@@ -19,7 +19,7 @@ On the server WU01 configure synchronization for required classes and product up
     * Windows Server 2012 R2
     * Windows Server 2016
 
-3. Import [KB2775511](http://www.catalog.update.microsoft.com/Search.aspx?q=KB2775511) for Windows 7 x64/x86
+3. Import [KB2775511](http://www.catalog.update.microsoft.com/Search.aspx?q=KB2775511) for Windows 7 x64/x86 to WSUS.
 
 If you have amount of disk space, add Automatic Approvals Rule with above classes and products, approve it to All Computers.
 
