@@ -1,3 +1,6 @@
+### v0.7.4 (Unreleased)
+ * Update Microsoft Deployment Toolkit (Build 6.3.8443.1000)
+
 ### v0.7.3 (2016-11-11)
  * Move documentation for DSC resources from Readme.md to [Wiki site](https://github.com/pvs043/cMDTBuildLab/wiki)
  * New documentation: [Update Module](https://github.com/pvs043/cMDTBuildLab/wiki/Update-cMDTBuildLab-module-on-MDT-Server) instructions
