@@ -3,6 +3,7 @@
 * [Home](https://github.com/pvs043/cMDTBuildLab/wiki)
 * [Quick Start](https://github.com/pvs043/cMDTBuildLab/wiki/Quick-Start)
 * [How to Update MDT Server](https://github.com/pvs043/cMDTBuildLab/wiki/Update-MDT-Server)
+* [Prepare Windows Update Server](https://github.com/pvs043/cMDTBuildLab/wiki/Prepare-Windows-Update-Server)
 * [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Version-History)
 * The DSC Resources:
   * [cMDTBuildApplication](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildApplication)
