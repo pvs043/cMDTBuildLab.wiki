@@ -3,7 +3,7 @@
 * [Home](https://github.com/pvs043/cMDTBuildLab/wiki)
 * [Quick Start](https://github.com/pvs043/cMDTBuildLab/wiki/Quick-Start)
 * [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Version-History)
-* [How to Update MDT Server](https://github.com/pvs043/cMDTBuildLab/wiki/Update-cMDTBuildLab-module-on-MDT-Server)
+* [How to Update MDT Server](https://github.com/pvs043/cMDTBuildLab/wiki/Update-MDT-Server)
 * The DSC Resources:
   * [cMDTBuildApplication](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildApplication)
   * [cMDTBuildBootstrapIni](https://github.com/pvs043/cMDTBuildLab/wiki/cMDTBuildBootstrapIni)
