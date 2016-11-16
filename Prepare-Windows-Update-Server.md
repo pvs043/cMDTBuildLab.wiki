@@ -25,7 +25,7 @@ If you have amount of disk space, add Automatic Approvals Rule with above classe
 
 Another way: deploy clean (from ISO) Windows Virtual Machines at your infrastructure, connect it to WSUS server and run this script on MDT server:
 ``` powershell
-  $updatesNeeded = Get-WsusUpdate -Classification All -Approval Unapproved  Status FailedOrNeeded 
+  $updatesNeeded = Get-WsusUpdate -Classification All -Approval Unapproved -Status FailedOrNeeded
   $updatesNeeded | Approve-WsusUpdate -Action Install -TargetGroupName "All Computers”
 ```
 This will be download and approve only needed actual updates.
