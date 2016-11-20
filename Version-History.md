@@ -1,7 +1,8 @@
-### v0.7.4 (Unreleased)
+### v0.7.4 (2016-11-20)
  * New documentation: [Prepare Windows Update Server](https://github.com/pvs043/cMDTBuildLab/wiki/Prepare-Windows-Update-Server)
  * Update Microsoft Deployment Toolkit (Build 6.3.8443.1000)
- * Add examples to all DSC Resources
+ * Add examples for all DSC Resources (PSScriptAnalyzer info)
+ * Add tests for all DSC Resources (PSScriptAnalyzer info)
 
 ### v0.7.3 (2016-11-11)
  * Move documentation for DSC resources from Readme.md to [Wiki site](https://github.com/pvs043/cMDTBuildLab/wiki)
