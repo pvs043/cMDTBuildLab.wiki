@@ -34,6 +34,6 @@ cMDTBuildTaskSequenceCustomize AddFeatures {
 	OSFeatures  = "NetFx3,TelnetClient"
     PSDriveName = $Node.PSDriveName
     PSDrivePath = $Node.PSDrivePath
-				}
+}
 ```
 See more complex example in "/Examples" folder of this project.
