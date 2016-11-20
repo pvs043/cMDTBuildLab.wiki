@@ -1,6 +1,7 @@
-### v0.7.5 (Unreleased)
+### v0.7.4 (Unreleased)
+ * New documentation: [Prepare Windows Update Server](https://github.com/pvs043/cMDTBuildLab/wiki/Prepare-Windows-Update-Server)
  * Update Microsoft Deployment Toolkit (Build 6.3.8443.1000)
- * Add examples to all DSC resources
+ * Add examples to all DSC Resources
 
 ### v0.7.3 (2016-11-11)
  * Move documentation for DSC resources from Readme.md to [Wiki site](https://github.com/pvs043/cMDTBuildLab/wiki)
