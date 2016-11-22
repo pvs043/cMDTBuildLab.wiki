@@ -1,4 +1,4 @@
-### v0.8.0 (Unreleased)
+### v0.8.0 (2016-11-22)
  * Rename script Install-MicrosoftVisualC++x86x64.wsf with Install-MicrosoftVisualCx86x64.wsf
  * Add script ImageFactoryV3-Build.ps1 by Mikael Nystrom for build Reference Images directly from MDT server with remote Powershell access to Hyper-V host
 
