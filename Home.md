@@ -11,12 +11,6 @@ After deploy and configure MDT server you are ready for build this Windows Refer
 * Windows 2012 R2
 * Windows 2016
 
-For full automatic build process install [MDT 2013 Update 2](https://www.microsoft.com/en-us/download/details.aspx?id=50407) and [winReferenceFactory](https://www.powershellgallery.com/packages/winReferenceFactory) Powershell module on Hyper-V host and do this steps:
-* Edit winReferenceFactory.xml for your settings
-* In MDT console copy needed for build Task Sequences to REF subfolder
-* Run **New-AutoGenRefImages** for start build process
-* You will be able to find the reference images on MDT server share
-
 See [Quick Start](https://github.com/pvs043/cMDTBuildLab/wiki/Quick-Start) page for step-by-step instructions.
 
 This project is constructed on the basis of developments of great enthusiasts of PowerShell and Windows build process:
