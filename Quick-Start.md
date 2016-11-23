@@ -31,10 +31,9 @@ Requirements:
 
 3. Install modules on the deployment server MDT01:<p>
    ```powershell
-   install-module -Name xSmbShare
-   install-module -Name cNtfsAccessControl
    install-module -Name cMDTBuildLab
    ```
+   (modules xSmbShare and cNtfsAccessControl will be installed automatically)
 
 4. Run Powershell ISE as Administrator and edit CustomizeIniFiles section at file<br>
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\Deploy_MDT_Server_ConfigurationData.pd1<br>
@@ -59,12 +58,21 @@ Requirements:
 
 6. Press F5 to run the script. It will take approximately 1 hour (Depending on internet capacity and virtualization hardware). The server will reboot ones during this process.
 
-7. Install [MDT 2013 Update 2](https://www.microsoft.com/en-us/download/details.aspx?id=50407) and [winReferenceFactory](https://www.powershellgallery.com/packages/winReferenceFactory) Powershell module on Hyper-V host.
-
-8. Edit winReferenceFactory.xml for your settings.
+7. Open file<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\ImageFactoryV3.xml<br>
+   and edit your Hyper-V host settings.
 
 9. In MDT console copy needed for build Task Sequences to REF subfolder.
 
-10. Run **New-AutoGenRefImages** command for start build process.
+10. Run script<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\ImageFactoryV3-Build.ps1<b>
+   for start build process. You can see job status with command:
+   ```powershell
+   Get-Job
+   ```
+   After all jobs will be completed, you may see results:
+   ```powershell
+   Get-Job | Receive-Job
+   ```
 
 You will be able to find the reference images in \\\MDT01\MDTBuildLab$\Captures share.
