@@ -62,10 +62,10 @@ Requirements:
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\ImageFactoryV3.xml<br>
    and edit your Hyper-V host settings.
 
-9. In MDT console copy needed for build Task Sequences to REF subfolder.
+8. In MDT console copy needed for build Task Sequences to REF subfolder.
 
-10. Run script<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\ImageFactoryV3-Build.ps1<b>
+9. Run script<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\ImageFactoryV3-Build.ps1<br>
    for start build process. You can see job status with command:
    ```powershell
    Get-Job
