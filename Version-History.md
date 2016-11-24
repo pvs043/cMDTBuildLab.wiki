@@ -1,7 +1,7 @@
 ### v0.8.0 (unreleased)
  * Rename script Install-MicrosoftVisualC++x86x64.wsf with Install-MicrosoftVisualCx86x64.wsf
  * Add script ImageFactoryV3-Build.ps1 by Mikael Nystrom for build Reference Images directly from MDT server with remote Powershell access to Hyper-V host
- * Install Windows Update Client for Windows 7 ([KB3138612](https://support.microsoft.com/en-us/kb/3177467)) before scan updates
+ * Install Windows Update Client for Windows 7 ([KB3138612](https://support.microsoft.com/en-us/kb/3138612)) before scan updates
 
 ### v0.7.4 (2016-11-20)
  * New documentation: [Prepare Windows Update Server](https://github.com/pvs043/cMDTBuildLab/wiki/Prepare-Windows-Update-Server)
