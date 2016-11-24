@@ -2,6 +2,7 @@
  * Rename script Install-MicrosoftVisualC++x86x64.wsf with Install-MicrosoftVisualCx86x64.wsf
  * Add script ImageFactoryV3-Build.ps1 by Mikael Nystrom for build Reference Images directly from MDT server with remote Powershell access to Hyper-V host
  * Install Windows Update Client for Windows 7 ([KB3138612](https://support.microsoft.com/en-us/kb/3138612)) before scan updates
+ * Install July 2016 update rollup for Windows 8.1 and Windows Server 2012 R2 ([KB3172614](https://support.microsoft.com/en-us/kb/3172614)) before scan updates: fix for Windows Update Client
 
 ### v0.7.4 (2016-11-20)
  * New documentation: [Prepare Windows Update Server](https://github.com/pvs043/cMDTBuildLab/wiki/Prepare-Windows-Update-Server)
