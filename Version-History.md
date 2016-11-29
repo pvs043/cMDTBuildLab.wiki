@@ -1,5 +1,5 @@
 ### v0.9.0 (unreleased)
- * Broken change: migrate to ImageFactoryV3-Build.ps1 by Mikael Nystrom:
+ * Broken change: migrate to new version of the ImageFactoryV3-Build.ps1 script:
    - CustomSettings.ini and Bootstrap.ini changed
    - remove KVP driver (need to update Boot Images)
  * Replace TAB characters to spaces at source files
