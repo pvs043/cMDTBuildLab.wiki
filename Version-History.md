@@ -1,8 +1,9 @@
 ### v0.9.0 (unreleased)
- * Broken change: migrate to new version of the ImageFactoryV3-Build.ps1 script:
+ * Breaking change - migrate to new version of the ImageFactoryV3-Build.ps1:
    - CustomSettings.ini and Bootstrap.ini changed
-   - remove KVP driver (need to update Boot Images)
- * Replace TAB characters to spaces at source files
+   - KVP driver for WinPE removed, need to update Boot Images
+   - ReadKVPData.vbs script removed from Scripts.zip source
+ * Replace TAB char to SPACES at source files of project
 
 ### v0.8.1 (2016-11-24)
  * Bugfix: Rename script Install-MicrosoftVisualC++x86x64.wsf with Install-MicrosoftVisualCx86x64.wsf
