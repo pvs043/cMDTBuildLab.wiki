@@ -1,8 +1,8 @@
 ### v0.9.0 (unreleased)
- * Breaking change - migrate to new version of the ImageFactoryV3-Build.ps1:
-   - CustomSettings.ini and Bootstrap.ini changed
-   - KVP driver for WinPE removed, need to update Boot Images
-   - ReadKVPData.vbs script removed from Scripts.zip source
+ * Attention - migrate to new version of the ImageFactoryV3-Build.ps1:
+   - CustomSettings.ini and Bootstrap.ini is changed
+   - KVP driver for Boot Images is removed, need to update Deployment Share
+   - ReadKVPData.vbs script was removed from Scripts.zip source
  * Replace TAB char to SPACES at source files of project
 
 ### v0.8.1 (2016-11-24)
