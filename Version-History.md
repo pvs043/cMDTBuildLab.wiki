@@ -1,4 +1,4 @@
-### v0.9.0 (unreleased)
+### v0.9.0 (2016-11-30)
  * Attention - migrate to new version of the ImageFactoryV3-Build.ps1:
    - CustomSettings.ini and Bootstrap.ini is changed
    - KVP driver for Boot Images is removed, need to update Deployment Share
