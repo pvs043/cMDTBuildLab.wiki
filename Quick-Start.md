@@ -56,7 +56,7 @@ Requirements:
 5. Open file<br>
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\Deploy_MDT_Server.ps1
 
-6. Press F5 to run the script, enter password for local MDT account. The install process will take approximately 1 hour (Depending on internet capacity and virtualization hardware). The server will reboot ones during installing.<br>
+6. Press F5 to run the script, enter password for local MDT account. The install process will take approximately one hour (depending on internet capacity and virtualization hardware). The server will reboot ones during installing.<br>
 You will be able to see results of installing, having executed the command of 'Get-DscConfigurationStatus -All'
 
 7. Open file<br>
