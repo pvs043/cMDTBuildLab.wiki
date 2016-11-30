@@ -56,7 +56,7 @@ Requirements:
 5. Open file<br>
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\Deploy_MDT_Server.ps1
 
-6. Press F5 to run the script. It will take approximately 1 hour (Depending on internet capacity and virtualization hardware). The server will reboot ones during this process.
+6. Press F5 to run the script, enter password for local MDT account. It will take approximately 1 hour (Depending on internet capacity and virtualization hardware). The server will reboot ones during this process.
 
 7. Open file<br>
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\ImageFactoryV3.xml<br>
