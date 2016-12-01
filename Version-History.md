@@ -1,3 +1,6 @@
+### v0.9.1 (unreleased)
+ * The settings of the DSC LocalConfigurationManager is corrected
+
 ### v0.9.0 (2016-11-30)
  * Attention - migrate to new version of the ImageFactoryV3-Build.ps1:
    - CustomSettings.ini and Bootstrap.ini is changed
