@@ -30,4 +30,4 @@ Another way: deploy clean (from ISO) Windows Virtual Machines at your infrastruc
 ```
 This will be download and approve only needed actual updates.
 
-_Note:_ accept the Licence Agreement for [Windows Malicious Software Removal Tool](https://support.microsoft.com/en-us/kb/890830) and Internet Explorer 11 manually before start the script.
+_Note:_ download manually from WSUS console and accept the Licence Agreement for [Windows Malicious Software Removal Tool](https://support.microsoft.com/en-us/kb/890830) and Internet Explorer 11 before start the script.
