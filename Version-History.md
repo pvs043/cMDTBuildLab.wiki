@@ -1,5 +1,6 @@
 ### v0.9.1 (unreleased)
  * Tuning the DSC LocalConfigurationManager settings
+ * Add customization of the Start Screen for Windows 10
 
 ### v0.9.0 (2016-11-30)
  * Attention - migrate to new version of the ImageFactoryV3-Build.ps1:
