@@ -1,7 +1,8 @@
 ### v0.9.1 (unreleased)
  * Tuning the DSC LocalConfigurationManager settings
  * Add customization of the Start Screen for Windows 10
- * Download script Action-CleanupBeforeSysprep.wsf from authors (Mikael Nystrom & Johan Arwidmark) directly
+ * Download script Action-CleanupBeforeSysprep.wsf from authors (Mikael Nystrom & Johan Arwidmark) directly from GitHub
+ * Cumulative Update for Windows 10 Version 1607 and Windows Server 2016: December 9, 2016 ([3201845](https://support.microsoft.com/en-us/kb/3201845))
 
 ### v0.9.0 (2016-11-30)
  * Attention - migrate to new version of the ImageFactoryV3-Build.ps1:
