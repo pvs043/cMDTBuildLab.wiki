@@ -23,7 +23,7 @@ On the server WU01 configure synchronization for required classes and product up
 
 If you have amount of disk space, add Automatic Approvals Rule with above classes and products, approve it to All Computers.
 
-Another way: deploy clean (from ISO) Windows Virtual Machines at your infrastructure, connect it to WSUS server and run this script at WSUS server:
+Another way: deploy clean (from ISO) Windows Virtual Machines at your infrastructure, connect it to WSUS server and run this script at WSUS:
 ``` powershell
   $updatesNeeded = Get-WsusUpdate -Classification All -Approval Unapproved -Status FailedOrNeeded
   $updatesNeeded | Approve-WsusUpdate -Action Install -TargetGroupName "All Computers”
