@@ -1,4 +1,4 @@
-### v0.9.1 (unreleased)
+### v0.9.1 (2016-12-10)
  * Tuning the DSC LocalConfigurationManager settings
  * Add customization of the Start Screen for Windows 10
  * Download script Action-CleanupBeforeSysprep.wsf from authors (Mikael Nystrom & Johan Arwidmark) directly from GitHub
