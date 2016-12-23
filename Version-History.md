@@ -1,3 +1,6 @@
+### v0.9.3 (Unreleased)
+* Windows 7 Update Client: replace [KB3138612](https://support.microsoft.com/en-us/kb/3138612) for [KB3172605](https://support.microsoft.com/en-us/kb/3172605)
+
 ### v0.9.2 (2016-12-15)
 * Cumulative update for Windows 10 Version 1607 and Windows Server 2016: December 13, 2016 ([KB3206632](https://support.microsoft.com/en-us/kb/3206632))
 * Install Servicing stack update for Windows 10 Version 1607: October 27, 2016 ([KB3199986](https://support.microsoft.com/en-us/kb/3199986)) as prerequisite for KB3206632
