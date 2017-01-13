@@ -2,7 +2,7 @@
 * Windows 7 Update Client: replace [KB3138612](https://support.microsoft.com/en-us/kb/3138612) for [KB3172605](https://support.microsoft.com/en-us/kb/3172605)
 * Customsettings.ini changes: Exclude updates that are already included in W7 Convenience update, but flagged incorrectly on Microsoft Update
 * Cumulative update for Windows 10 Version 1607 and Windows Server 2016: January 10, 2017 ([KB3213986](https://support.microsoft.com/en-us/kb/3213986))
-* Do not download and install [KB3206632](https://support.microsoft.com/en-us/kb/3206632) as prerequisite for Windows 10 Cumulative update
+* Do not download and install [KB3199986](https://support.microsoft.com/en-us/kb/3199986) as prerequisite for Windows 10 Cumulative update
 
 ### v0.9.2 (2016-12-15)
 * Cumulative update for Windows 10 Version 1607 and Windows Server 2016: December 13, 2016 ([KB3206632](https://support.microsoft.com/en-us/kb/3206632))
