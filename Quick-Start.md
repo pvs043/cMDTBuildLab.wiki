@@ -36,7 +36,7 @@ Requirements:
    (modules xSmbShare and cNtfsAccessControl will be installed automatically)
 
 4. Run Powershell ISE as Administrator and edit CustomizeIniFiles section at file<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\Deploy_MDT_Server_ConfigurationData.pd1<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\Deploy_MDT_Server_ConfigurationData.pd1<br>
    for your WSUS configuration:<br>
    ``` cmd
    CustomizeIniFiles  = @(
@@ -54,7 +54,7 @@ Requirements:
    ```
 
 5. Open file<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\Deploy_MDT_Server.ps1
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\Deploy_MDT_Server.ps1
 
 6. Press F5 to run the script, enter password for local MDT account. The install process will take approximately one hour (depending on internet capacity and virtualization hardware). The server will reboot ones during installing.<br>
 You will be able to see results of installing, having executed the command
@@ -63,13 +63,13 @@ You will be able to see results of installing, having executed the command
    ```
 
 7. Open file<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\ImageFactoryV3.xml<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\ImageFactoryV3.xml<br>
    and edit your Hyper-V host settings.
 
 8. In MDT console copy needed for build Task Sequences to REF subfolder.
 
 9. Run script<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Examples\ImageFactoryV3-Build.ps1<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\ImageFactoryV3-Build.ps1<br>
    for start build process. You can see job status with command:
    ```powershell
    Get-Job
