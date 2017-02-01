@@ -9,11 +9,17 @@ Recommendations:
 * Windows Update Server (WSUS): WU01 (Windows 2012 R2 or above)
 
 Requirements:
-* Deployment server: MDT01 (Windows 2012 R2 + WMF 5.0 or Windows 2016)<br>
+* Deployment server: MDT01 (Windows 2012 R2 + WMF 5.1 or Windows 2016)<br>
     Disk C: - System<br>
     Disk E: - DATA<br>
     (Disk D: is used for Temp in Azure or Virtual DVD for on-premise deploy)
 * Hyper-V Host: HV01 (Windows 2012 R2 or above)
+* Original media (ISO) images:
+    Windows 7 with SP1 (April 2011)
+    Windows 8.1 (November 2014)
+    Windows 2012 R2 (November 2014)
+    Windows 10 Version 1607 (November 2016)
+    Windows 2016  (November 2016)
 
 ## Copy sources
 
