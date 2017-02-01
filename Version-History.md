@@ -3,6 +3,7 @@
 * WMF 5.1 for Windows 8.1 and Windows 2012 R2
 * Support to install WMF 5.1 for Windows 8.1
 * Tested with latest Windows 10 Version 1607 and Windows Server 2016 ISO (November 2016)
+* Remove offline install of the Servicing stack and Cumulative updates for Windows 10 Version 1607 and Windows 2016
 
 ### v0.9.3 (2017-01-13)
 * Windows 7 Update Client: replace [KB3138612](https://support.microsoft.com/en-us/kb/3138612) for [KB3172605](https://support.microsoft.com/en-us/kb/3172605)
