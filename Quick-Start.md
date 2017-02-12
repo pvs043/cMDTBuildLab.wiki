@@ -42,7 +42,7 @@ Requirements:
    (modules xSmbShare and cNtfsAccessControl will be installed automatically)
 
 4. Run Powershell ISE as Administrator and edit CustomizeIniFiles section at file<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\Deploy_MDT_Server_ConfigurationData.pd1<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\Deploy_MDT_Server_ConfigurationData.psd1<br>
    for your WSUS configuration:<br>
    ``` cmd
    CustomizeIniFiles  = @(
