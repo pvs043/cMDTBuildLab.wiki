@@ -1,4 +1,4 @@
-### (Unreleased)
+### v1.0.0 (2017-02-15)
 * Move deploy scripts to /Deploy folder
 * WMF 5.1 for Windows 8.1 and Windows 2012 R2
 * Support to install WMF 5.1 for Windows 8.1
