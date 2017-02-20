@@ -19,7 +19,8 @@ Requirements:
     Windows 8.1 (November 2014)<br>
     Windows 2012 R2 (November 2014)<br>
     Windows 10 Version 1607 (November 2016)<br>
-    Windows 2016  (November 2016)
+    Windows 2016  (November 2016)<br><br>
+    _Note: Example deploy script Deploy_MDT_Server_ConfigurationData.psd1 build Windows 7 / 8.1 /10 Enterprise Edition and Windows 2012 R2 / Windows 2016 Standard Edition. Edit Sections "TaskSequences/OSName" as you need._
 
 ## Copy sources
 
