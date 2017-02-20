@@ -33,7 +33,8 @@ Requirements:
    * Windows10x86
    * Windows10x64
    * Windows2012R2
-   * Windows2016
+   * Windows2016<br><br>
+   _Note: this is a full set of Windows images. If you want to build part of them, copy only needed and comment out sections at Deploy_MDT_Server_ConfigurationData.psd1._
 
 3. Install modules on the deployment server MDT01:<p>
    ```powershell
@@ -68,13 +69,18 @@ You will be able to see results of installing, having executed the command
    Get-DscConfigurationStatus -All
    ```
 
-7. Open file<br>
+7. Check and enable WinRM on Hyper-V host:
+   ``` cmd
+   winrm quickconfig
+   ```
+
+8. Open file<br>
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\ImageFactoryV3.xml<br>
    and edit your Hyper-V host settings.
 
-8. In MDT console copy needed for build Task Sequences to REF subfolder.
+9. In MDT console copy needed for build Task Sequences to REF subfolder.
 
-9. Run script<br>
+10. Run script<br>
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\ImageFactoryV3-Build.ps1<br>
    for start build process. You can see job status with command:
    ```powershell
