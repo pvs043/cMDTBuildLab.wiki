@@ -35,7 +35,8 @@ Requirements:
    * Windows10x64
    * Windows2012R2
    * Windows2016<br><br>
-   _Note: this is a full set of Windows images. If you want to build part of them, copy only needed and comment out sections at Deploy_MDT_Server_ConfigurationData.psd1._
+   _Note: this is a full set of Windows images. If you want to build part of them, copy only needed and comment out sections at Deploy_MDT_Server_ConfigurationData.psd1._<br><br>
+   You may use Deploy/Unpack-ISO.ps1 script for automation.
 
 3. Install modules on the deployment server MDT01:<p>
    ```powershell
