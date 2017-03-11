@@ -11,6 +11,8 @@ Available parameters:
 * <b>[Disable]</b> - "true" / "false"
 * <b>[Description]</b> - Description of the Step/Group
 * <b>[AddAfter]</b> - Add this Step/Group after that Step
+* <b>[TSVarName]</b> - TS variable name
+* <b>[TSVarValue]</b> - TS variable value
 * <b>[OSName]</b> - "Windows 7" / "Windows 8.1" / "Windows 10" / "Windows 2012 R2" / "Windows 2016"
 * <b>[OSFeatures]</b> - OS Features
 * <b>[Command]</b> - Command line for 'Run Command line' step
