@@ -26,7 +26,9 @@ Requirements:
 
 1. Create a source directory (E:\Source). If you use another driveletter and path you need to edit the configuration file (Deploy_MDT_Server_ConfigurationData.psd1)
 
-2. Create subfolders under "E:\Source" and copy content from official Windows ISO to it:
+2. Use Deploy/Import-ISO.ps1 script for automation<br>
+   -or-<br>
+   Create subfolders under "E:\Source" and copy content from official Windows ISO to it:
    * Windows7x86
    * Windows7x64
    * Windows81x86
@@ -35,8 +37,7 @@ Requirements:
    * Windows10x64
    * Windows2012R2
    * Windows2016<br><br>
-   _Note: this is a full set of Windows images. If you want to build part of them, copy only needed and comment out sections at Deploy_MDT_Server_ConfigurationData.psd1._<br><br>
-   You may use Deploy/Import-ISO.ps1 script for automation.
+   _Note: this is a full set of Windows images. If you want to build part of them, copy only needed and comment out sections at Deploy_MDT_Server_ConfigurationData.psd1._
 
 3. Install modules on the deployment server MDT01:<p>
    ```powershell
