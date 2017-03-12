@@ -64,7 +64,8 @@ Requirements:
    ```
 
 5. Open file<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\Deploy_MDT_Server.ps1
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\Deploy_MDT_Server.ps1<br>
+   **Create Checkpoint for your MDT Server virtual machine.**
 
 6. Press F5 to run the script, enter password for local MDT account. The install process will take approximately one hour (depending on internet capacity and virtualization hardware). The server will reboot ones during installing.<br>
 You will be able to see results of installing, having executed the command
