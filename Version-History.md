@@ -1,6 +1,6 @@
 ### (Unreleased)
 * Add Import-ISO.ps1 script for auto-unpack source ISO images to MDT sources folder
-* Add Product Key configuration for MSDN/Evalution sources
+* Add Product Key configuration for MSDN/Evaluation sources
 
 ### v1.0.0 (2017-02-16)
 * Move deploy scripts to /Deploy folder
