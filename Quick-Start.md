@@ -19,8 +19,7 @@ Requirements:
     Windows 8.1 (November 2014)<br>
     Windows 2012 R2 (November 2014)<br>
     Windows 10 Version 1607 (November 2016)<br>
-    Windows 2016  (November 2016)<br><br>
-    _Note: Example deploy script Deploy_MDT_Server_ConfigurationData.psd1 build Windows 7 / 8.1 /10 Enterprise Edition and Windows 2012 R2 / Windows 2016 Standard Edition. Edit Sections "TaskSequences/OSName" as you need._
+    Windows 2016  (November 2016)
 
 ## Copy sources
 
@@ -37,13 +36,23 @@ Requirements:
    * Windows10x64
    * Windows2012R2
    * Windows2016<br><br>
-   _Note: this is a full set of Windows images. If you want to build part of them, copy only needed and comment out sections at Deploy_MDT_Server_ConfigurationData.psd1._
+   _Note: this is a full set of Windows images. If you want to build part of them, copy only needed._
 
 3. Install modules on the deployment server MDT01:<p>
    ```powershell
    install-module -Name cMDTBuildLab
    ```
    (modules xSmbShare and cNtfsAccessControl will be installed automatically)
+
+4. There are two Example deploy configurations:
+   * "Deploy/Deploy_MDT_Server_ConfigurationData_Lite.psd1" for build only Windows 10 x86 Evaluation Edition
+   * "Deploy/Deploy_MDT_Server_ConfigurationData.psd1" for build full set of images (Windows 7 / 8.1 / 10 Enterprise Edition and Windows 2012 R2 / Windows 2016 Standard Edition<br>
+   Edit C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\Deploy\Deploy_MDT_Server.ps1 script:
+   ```powershell
+   #Get configuration data
+   $ConfigurationData = Invoke-Expression (Get-Content -Path "$PSScriptRoot\Deploy_MDT_Server_ConfigurationData.psd1" -Raw)       # Full
+   #$ConfigurationData = Invoke-Expression (Get-Content -Path "$PSScriptRoot\Deploy_MDT_Server_ConfigurationData_Lite.psd1" -Raw) # Only Windows 10 x86 Evaluation
+   ```   
 
 4. Run Powershell ISE as Administrator and edit CustomizeIniFiles section at file<br>
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\Deploy_MDT_Server_ConfigurationData.psd1<br>
