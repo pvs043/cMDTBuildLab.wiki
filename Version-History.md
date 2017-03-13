@@ -1,6 +1,7 @@
 ### (Unreleased)
 * Add Import-ISO.ps1 script for auto-unpack source ISO images to MDT sources folder
 * Add Product Key configuration for MSDN/Evaluation sources
+* Add 'Lite' configuration for build Windows 10 x86 image only
 
 ### v1.0.0 (2017-02-16)
 * Move deploy scripts to /Deploy folder
