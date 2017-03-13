@@ -50,8 +50,8 @@ Requirements:
    Edit C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\Deploy\Deploy_MDT_Server.ps1 script:
    ```powershell
    #Get configuration data
-   $ConfigurationData = Invoke-Expression (Get-Content -Path "$PSScriptRoot\Deploy_MDT_Server_ConfigurationData.psd1" -Raw)       # Full
    #$ConfigurationData = Invoke-Expression (Get-Content -Path "$PSScriptRoot\Deploy_MDT_Server_ConfigurationData_Lite.psd1" -Raw) # Only Windows 10 x86 Evaluation
+   $ConfigurationData = Invoke-Expression (Get-Content -Path "$PSScriptRoot\Deploy_MDT_Server_ConfigurationData.psd1" -Raw)       # Full
    ```   
 
 4. Run Powershell ISE as Administrator and edit CustomizeIniFiles section at file<br>
