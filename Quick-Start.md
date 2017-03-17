@@ -48,7 +48,8 @@ Requirements:
    * "Deploy/Deploy_MDT_Server_ConfigurationData_Lite.psd1" for build only Windows 10 x86 Evaluation Edition
    * "Deploy/Deploy_MDT_Server_ConfigurationData.psd1" for build full set of images (Windows 7 / 8.1 / 10 Enterprise Edition and Windows 2012 R2 / Windows 2016 Standard Edition
 
-   Edit C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\Deploy_MDT_Server.ps1 script:
+   Edit script<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\Deploy_MDT_Server.ps1:
    ```powershell
    #Get configuration data
    #$ConfigurationData = Invoke-Expression (Get-Content -Path "$PSScriptRoot\Deploy_MDT_Server_ConfigurationData_Lite.psd1" -Raw) # Only Windows 10 x86 Evaluation
