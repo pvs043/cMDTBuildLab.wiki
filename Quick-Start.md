@@ -23,7 +23,7 @@ Requirements:
 
 ## Deploy
 
-1. Create a source directory (E:\Source). If you use another driveletter and path you need to edit the configuration file (Deploy_MDT_Server_ConfigurationData.psd1)
+1. Create a source directory E:\Source on MDT server. If you use another driveletter and path you need to edit the configuration file (Deploy_MDT_Server_ConfigurationData.psd1)
 
 2. Use Deploy/Import-ISO.ps1 script for automation<br>
    -or-<br>
