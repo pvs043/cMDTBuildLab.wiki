@@ -21,7 +21,7 @@ Requirements:
     Windows 10 Version 1607 (November 2016)<br>
     Windows 2016  (November 2016)
 
-## Copy sources
+## Deploy
 
 1. Create a source directory (E:\Source). If you use another driveletter and path you need to edit the configuration file (Deploy_MDT_Server_ConfigurationData.psd1)
 
@@ -46,17 +46,30 @@ Requirements:
 
 4. There are two Example deploy configurations:
    * "Deploy/Deploy_MDT_Server_ConfigurationData_Lite.psd1" for build only Windows 10 x86 Evaluation Edition
-   * "Deploy/Deploy_MDT_Server_ConfigurationData.psd1" for build full set of images (Windows 7 / 8.1 / 10 Enterprise Edition and Windows 2012 R2 / Windows 2016 Standard Edition<br>
-   Edit C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\Deploy\Deploy_MDT_Server.ps1 script:
+   * "Deploy/Deploy_MDT_Server_ConfigurationData.psd1" for build full set of images (Windows 7 / 8.1 / 10 Enterprise Edition and Windows 2012 R2 / Windows 2016 Standard Edition
+
+   Edit C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\Deploy_MDT_Server.ps1 script:
    ```powershell
    #Get configuration data
    #$ConfigurationData = Invoke-Expression (Get-Content -Path "$PSScriptRoot\Deploy_MDT_Server_ConfigurationData_Lite.psd1" -Raw) # Only Windows 10 x86 Evaluation
    $ConfigurationData = Invoke-Expression (Get-Content -Path "$PSScriptRoot\Deploy_MDT_Server_ConfigurationData.psd1" -Raw)       # Full
-   ```   
+   ```
 
-4. Run Powershell ISE as Administrator and edit CustomizeIniFiles section at file<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\Deploy_MDT_Server_ConfigurationData.psd1<br>
-   for your WSUS configuration:<br>
+   If needed, change **OSName** at Task Sequence configuration:
+   ```powershell
+        #Task sqeuences; are dependent on imported Operating system and Applications in MDT
+        TaskSequences   = @(
+            @{
+                Ensure   = "Present"
+                Name     = "Windows 10 x86"
+                Path     = "Windows 10"
+                OSName   = "Windows 10\Windows 10 Enterprise Evaluation in Windows 10 x86 install.wim"
+   ```
+
+5. Run Powershell ISE as Administrator and edit CustomizeIniFiles section at file<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\Deploy_MDT_Server_ConfigurationData.psd1<br>
+   for your WSUS configuration:
+
    ``` cmd
    CustomizeIniFiles  = @(
        @{  
@@ -72,36 +85,38 @@ Requirements:
    )
    ```
 
-5. Open file<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\Deploy_MDT_Server.ps1<br>
+6. Open file<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\Deploy_MDT_Server.ps1<br>
    **Create Checkpoint for your MDT Server virtual machine.**
 
-6. Press F5 to run the script, enter password for local MDT account. The install process will take approximately one hour (depending on internet capacity and virtualization hardware). The server will reboot ones during installing.<br>
-You will be able to see results of installing, having executed the command
-   ```powershell
-   Get-DscConfigurationStatus -All
-   ```
+7. Press F5 to run the script, enter password for local MDT account. The install process will take approximately one hour (depending on internet capacity and virtualization hardware). The server will reboot ones during installing.
 
-7. Check and enable WinRM on Hyper-V host:
+   You will be able to see results of installing, having executed the command
+      ```powershell
+      Get-DscConfigurationStatus -All
+      ```
+
+8. Check and enable WinRM on Hyper-V host:
    ``` cmd
    winrm quickconfig
    ```
 
-8. Open file<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\ImageFactoryV3.xml<br>
+9. Open file<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\ImageFactoryV3.xml<br>
    and edit your Hyper-V host settings.
 
-9. In MDT console copy needed for build Task Sequences to REF subfolder.
+10. In MDT console copy needed for build Task Sequences to REF subfolder.
 
-10. Run script<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\1.0.0\Deploy\ImageFactoryV3-Build.ps1<br>
+11. Run script<br>
+   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\ImageFactoryV3-Build.ps1<br>
    for start build process. You can see job status with command:
-   ```powershell
-   Get-Job
-   ```
-   After all jobs will be completed, you may see results:
-   ```powershell
-   Get-Job | Receive-Job
-   ```
+      ```powershell
+      Get-Job
+      ```
+      After all jobs will be completed, you may see results:
+      ```powershell
+      Get-Job | Receive-Job
+      ```
+
 
 You will be able to find the reference images in \\\MDT01\MDTBuildLab$\Captures share.
