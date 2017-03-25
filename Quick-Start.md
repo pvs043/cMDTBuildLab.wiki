@@ -23,13 +23,13 @@ Requirements:
 
 ## Deploy
 
-1. Create a source directory E:\Source on MDT server. If you use another driveletter and path you need to edit the configuration file (Deploy_MDT_Server_ConfigurationData.psd1)
-
-2. Install modules on the deployment server MDT01:<p>
+1. Install modules on the deployment server MDT01:<p>
    ```powershell
    install-module -Name cMDTBuildLab
    ```
    (modules xSmbShare and cNtfsAccessControl will be installed automatically)
+
+2. Create a source directory E:\Source on MDT server. If you use another driveletter and path you need to edit the configuration file (Deploy/Deploy_MDT_Server_ConfigurationData.psd1)
 
 3. Use Deploy/Import-ISO.ps1 script for automation<br>
    -or-<br>
