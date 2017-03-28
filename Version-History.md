@@ -1,3 +1,6 @@
+### (Unreleased)
+* Fix warnings from PSScriptAnalyzer
+
 ### v1.1.0 (2017-03-16)
 * Add Import-ISO.ps1 script for auto-unpack source ISO images to MDT sources folder
 * Add Product Key configuration for MSDN/Evaluation sources
