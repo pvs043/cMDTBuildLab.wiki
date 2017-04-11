@@ -1,7 +1,9 @@
 ### (Unreleased)
-* Fix warnings from PSScriptAnalyzer
 * Update ADK 10 to v.1703 (Build: 10.1.15063.0). Known bug: disable Secure Boot for MDT server before deploy
+* Update Silverlight to 5.1.50906.0
 * Set default value for install DSC resources (Ensure = "Present")
+* Tested with Windows 10 Creators Update (Build 1703)
+* Fix warnings from PSScriptAnalyzer
 
 ### v1.1.0 (2017-03-16)
 * Add Import-ISO.ps1 script for auto-unpack source ISO images to MDT sources folder
