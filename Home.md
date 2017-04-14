@@ -1,7 +1,7 @@
 ### Welcome to the MDT Build Factory project!
 This is a Build Factory for create Reference images of Windows systems with Microsoft Deployment Toolkit and Powershell DSC.
 
-Why MDT? See [The battle begins - Building the perfect reference image for ConfigMgr 2012] (http://deploymentresearch.com/Research/Post/431/The-battle-begins-Building-the-perfect-reference-image-for-ConfigMgr-2012).<br>
+Why MDT? See [The battle begins - Building the perfect reference image for ConfigMgr 2012](http://deploymentresearch.com/Research/Post/431/The-battle-begins-Building-the-perfect-reference-image-for-ConfigMgr-2012).<br>
 Why PowerShell DSC? This solution is a **full automatic** - on Premise or Azure. One PS module used for build MDT service "from scratch".
 
 After deploy and configure MDT server you are ready for build this Windows Reference Images:
