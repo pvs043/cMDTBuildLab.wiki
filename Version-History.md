@@ -1,4 +1,4 @@
-### v1.2.0 (2017-04-14)
+### v1.2.0 (2017-04-15)
 * Update ADK 10 to v.1703 (Build: 10.1.15063.0). Known bug: disable Secure Boot for MDT server before deploy
 * Update Silverlight to 5.1.50906.0
 * Set default value for install DSC resources (Ensure = "Present")
