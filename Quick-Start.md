@@ -74,7 +74,6 @@ Requirements:
    ``` cmd
    CustomizeIniFiles  = @(
        @{  
-           Ensure               = "Present"
            Name                 = "CustomSettingsIni"
            Path                 = "\Control\CustomSettings.ini"
            Company              = "My Build Lab"
