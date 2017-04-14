@@ -61,7 +61,6 @@ Requirements:
         #Task sqeuences; are dependent on imported Operating system and Applications in MDT
         TaskSequences   = @(
             @{
-                Ensure   = "Present"
                 Name     = "Windows 10 x86"
                 Path     = "Windows 10"
                 OSName   = "Windows 10\Windows 10 Enterprise Evaluation in Windows 10 x86 install.wim"
