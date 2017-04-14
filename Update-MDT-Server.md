@@ -22,5 +22,5 @@ Script     0.7.0      cMDTBuildLab  {Import-MicrosoftDeploymentToolkitModule, ..
 Uninstall-Module -Name cMDTBuildLab -RequiredVersion 0.7.0
 ```
 * Remove E:\MDTBuildLab folder
-* Remove any **old versions** of prerequisites at E:\Source (CU for Windows 10, SilverLight, etc). Follow up the [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Version-History) for actual changes
+* Remove any **old versions** of prerequisites at E:\Source (ADK, SilverLight, etc). Follow up the [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Version-History) for actual changes
 * Run DSC configuration script for build new MDT share
