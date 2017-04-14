@@ -9,7 +9,6 @@ On the server WU01 configure synchronization for required classes and product up
     * Tools
     * Update Rollups
     * Updates
-    * Upgrades (optional)
 
 2. Products:
     * Develeper Tools, Runtimes, and Redistributables (all sections)
