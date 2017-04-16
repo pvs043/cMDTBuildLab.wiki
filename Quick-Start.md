@@ -18,7 +18,7 @@ Requirements:
     Windows 7 with SP1 (April 2011)<br>
     Windows 8.1 (November 2014)<br>
     Windows 2012 R2 (November 2014)<br>
-    Windows 10 Version 1607 (November 2016)<br>
+    Windows 10 Version 1703 (March 2017)<br>
     Windows 2016  (November 2016)
 
 ## Deploy
