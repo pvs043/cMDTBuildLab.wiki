@@ -1,6 +1,6 @@
 ### (Unreleased)
 * Change importing for PSD1 files, Invoke-Expression removed
-* [internal] re-organize source tree at GitHub
+* [internal] Reorganize source tree at GitHub
 
 ### v1.2.0 (2017-04-15)
 * Update ADK 10 to v.1703 (Build: 10.1.15063.0). Known bug: disable Secure Boot for MDT server before deploy
