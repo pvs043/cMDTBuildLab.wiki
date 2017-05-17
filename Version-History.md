@@ -1,7 +1,7 @@
 ### (Unreleased)
 * Change importing for PSD1 files, Invoke-Expression removed
 * [internal] Reorganize source tree at GitHub
-* Disable SMB 1.0 protocol [MS17-010](https://technet.microsoft.com/en-us/library/security/ms17-010.aspx)
+* Disable SMB 1.0 protocol [MS17-010](https://technet.microsoft.com/en-us/library/security/ms17-010.aspx) for Windows 7 / 8.1 (Good bye, WannaCry!)
 
 ### v1.2.0 (2017-04-15)
 * Update ADK 10 to v.1703 (Build: 10.1.15063.0). Known bug: disable Secure Boot for MDT server before deploy
