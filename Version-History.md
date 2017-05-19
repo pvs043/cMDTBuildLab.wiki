@@ -1,6 +1,6 @@
 ### (Unreleased)
 * Change importing for PSD1 files, Invoke-Expression removed
-* [internal] Reorganize source tree at GitHub
+* Reorganize source tree at GitHub
 * Disable SMB 1.0 protocol (see [MS17-010](https://technet.microsoft.com/en-us/library/security/ms17-010.aspx)) for Windows 7 / 8.1 (Good bye, WannaCrypt)
 
 ### v1.2.0 (2017-04-15)
