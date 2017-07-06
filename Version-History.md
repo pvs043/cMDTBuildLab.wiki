@@ -1,3 +1,8 @@
+### Unreleased
+* Update Silverlight to 5.1.50907.0
+* Fix ScriptAnalyzer warnings at Import-ISO.ps1 script
+* Build with AppVeyor
+
 ### v1.3.0 (2017-05-22)
 * Change importing for PSD1 files, Invoke-Expression removed
 * Fix bug at configuration for import OS images
