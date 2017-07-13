@@ -1,4 +1,4 @@
-### Unreleased
+### v1.4.0 (2017-07-13)
 * Update Silverlight to 5.1.50907.0
 * Fix ScriptAnalyzer warnings at Import-ISO.ps1 script
 * Build with AppVeyor
