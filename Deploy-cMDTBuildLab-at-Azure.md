@@ -13,5 +13,5 @@ Start Windows PowerShell with administrative rights.
 3. Install template from azuredeploy.json:<br>
   (cd to cMDTBuildLab\Azure)
 ``` powershell
-  New-AzureRmResourceGroupDeployment -ResourceGroupName cMDTBuildLab -TemplateFile azuredeploy.json
+  New-AzureRmResourceGroupDeployment -ResourceGroupName MDTBuildLab -TemplateFile azuredeploy.json
 ```
