@@ -1,10 +1,51 @@
-Start Windows PowerShell ISE with administrative rights. Change directory to cMDTBuildLab\Azure
+Install Azure Resource Manager Module (run as Administrator):
  
-1. Run script:
 ``` powershell
   Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
   Install-Module AzureRM
-  Login-AzureRmAccount
-  New-AzureRmResourceGroup -Name MDTBuildLab -Location "North Europe"
-  New-AzureRmResourceGroupDeployment -ResourceGroupName MDTBuildLab -TemplateFile azuredeploy.json
 ```
+
+Start PowerShell ISE as user. Run script:
+
+``` powershell
+  Login-AzureRmAccount
+
+  # Select location for your deployment:
+  # $resources = Get-AzureRmResourceProvider -ProviderNamespace Microsoft.Compute
+  # $resources.ResourceTypes.Where{($_.ResourceTypeName -eq 'virtualMachines')}.LocationsEast US
+  # East US 2
+  # West US
+  # Central US
+  # North Central US
+  # South Central US
+  # North Europe
+  # West Europe
+  # East Asia
+  # Southeast Asia
+  # Japan East
+  # Japan West
+  # Australia East
+  # Australia Southeast
+  # Brazil South
+  # South India
+  # Central India
+  # West India
+  # Canada Central
+  # Canada East
+  # West US 2
+  # West Central US
+  # UK South
+  # UK West
+  # Korea Central
+  # Korea South
+
+  $location   = "North Europe"
+
+  # Set path to deployment template:
+  $deployment = "c:\Projects\Build\cMDTBuildLab\Azure\azuredeploy.json"
+
+  # Deploy MDTBuild fabric:
+  New-AzureRmResourceGroup -Name MDTBuildLab -Location $location
+  New-AzureRmResourceGroupDeployment -ResourceGroupName MDTBuildLab -TemplateFile $deployment
+```
+
