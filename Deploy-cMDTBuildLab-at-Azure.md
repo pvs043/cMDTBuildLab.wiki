@@ -42,7 +42,7 @@ Start PowerShell ISE as user. Run script:
   $location   = "North Europe"
 
   # Set path to deployment template:
-  $deployment = "c:\Projects\Build\cMDTBuildLab\Azure\azuredeploy.json"
+  $deployment = "c:\Projects\Build\cMDTBuildLab\Azure\MDTBuildLabAzure.json"
 
   # Deploy MDTBuild fabric:
   New-AzureRmResourceGroup -Name MDTBuildLab -Location $location
