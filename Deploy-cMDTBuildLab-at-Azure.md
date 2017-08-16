@@ -39,7 +39,7 @@ Start PowerShell ISE as user. Run script:
   # Korea Central
   # Korea South
 
-  $location   = "North Europe"
+  $location   = "West Europe"
 
   # Set path to deployment template:
   $deployment = "c:\Projects\Build\cMDTBuildLab\Azure\MDTBuildLabAzure.json"
