@@ -45,7 +45,12 @@ Start PowerShell ISE as user. Run script:
   $deployment = "c:\Projects\Build\cMDTBuildLab\Azure\MDTBuildLabAzure.json"
 
   # Deploy MDTBuild fabric:
+  $StartTime = Get-Date
   New-AzureRmResourceGroup -Name MDTBuildLab -Location $location
   New-AzureRmResourceGroupDeployment -ResourceGroupName MDTBuildLab -TemplateFile $deployment
+  $EndTime = Get-Date
+  $ElapsedTime = $EndTime - $StartTime
+  $mins = [int]$ElapsedTime.TotalMinutes
+  Write-Host "MDT Lab was builded at $mins min." -ForegroundColor Green
 ```
 
