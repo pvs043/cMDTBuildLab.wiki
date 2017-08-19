@@ -21,37 +21,6 @@ Start PowerShell ISE as user. Run script:
 
 ``` powershell
   Login-AzureRmAccount
-
-  # Select location for your deployment:
-  # $resources = Get-AzureRmResourceProvider -ProviderNamespace Microsoft.Compute
-  # $resources.ResourceTypes.Where{($_.ResourceTypeName -eq 'virtualMachines')}.Locations
-  # East US
-  # East US 2
-  # West US
-  # Central US
-  # North Central US
-  # South Central US
-  # North Europe
-  # West Europe
-  # East Asia
-  # Southeast Asia
-  # Japan East
-  # Japan West
-  # Australia East
-  # Australia Southeast
-  # Brazil South
-  # South India
-  # Central India
-  # West India
-  # Canada Central
-  # Canada East
-  # West US 2
-  # West Central US
-  # UK South
-  # UK West
-  # Korea Central
-  # Korea South
-
   $location   = "West Europe"
 
   # Set path to deployment template:
