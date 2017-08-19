@@ -12,7 +12,8 @@ Start PowerShell ISE as user. Run script:
 
   # Select location for your deployment:
   # $resources = Get-AzureRmResourceProvider -ProviderNamespace Microsoft.Compute
-  # $resources.ResourceTypes.Where{($_.ResourceTypeName -eq 'virtualMachines')}.LocationsEast US
+  # $resources.ResourceTypes.Where{($_.ResourceTypeName -eq 'virtualMachines')}.Locations
+  # East US
   # East US 2
   # West US
   # Central US
