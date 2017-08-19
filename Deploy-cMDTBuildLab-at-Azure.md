@@ -1,5 +1,11 @@
 In June 2017, Microsoft announced availability of Hyper-V-enabled virtual machines at Azure. So today, you can deploy the MdtBuildlab to the cloud!
 
+Install Azure Resource Manager Module (run as Administrator):
+``` powershell
+  Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
+  Install-Module AzureRM
+```
+
 Before begin, check Azure region with Hyper-V-enabled VMs (size Standard_E2s_v3):
 ``` powershell
 Login-AzureRmAccount
@@ -10,15 +16,7 @@ foreach ($loc in $locations) {
 }
 ```
 
-Install Azure Resource Manager Module (run as Administrator):
- 
-``` powershell
-  Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
-  Install-Module AzureRM
-```
-
 Start PowerShell ISE as user. Run script:
-
 ``` powershell
   Login-AzureRmAccount
   $location   = "West Europe"
