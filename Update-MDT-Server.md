@@ -15,4 +15,4 @@ Update-Module -Name cMDTBuildLab -Verbose
 ```
 * Remove E:\MDTBuildLab folder
 * Remove any **old versions** of prerequisites at E:\Source (ADK, SilverLight, etc). Follow up the [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Version-History) for actual changes
-* Run DSC configuration script for build new MDT share
+* Run [DSC configuration script](https://github.com/pvs043/cMDTBuildLab/wiki/Quick-Start) for build new MDT share
