@@ -1,3 +1,9 @@
+### v2.0.0 (2017-10-23)
+* Update download script for VC++ libs: install 2008/2010/2012/2013/2017
+* ADK v.1709 (Build: 10.1.16299.15)
+* Tested with Windows 10 Fall Creators Update
+* Add Windows Server 1709 deployment
+
 ### v1.4.0 (2017-07-13)
 * Update Silverlight to 5.1.50907.0
 * Fix ScriptAnalyzer warnings at Import-ISO.ps1 script
