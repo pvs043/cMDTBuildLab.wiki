@@ -42,7 +42,8 @@ Requirements:
    * Windows10x86
    * Windows10x64
    * Windows2012R2
-   * Windows2016<br><br>
+   * Windows2016
+   * Windows1709<br><br>
    _Note: this is a full set of Windows images. If you want to build part of them, copy only needed._
 
 4. There are two Example deploy configurations:
