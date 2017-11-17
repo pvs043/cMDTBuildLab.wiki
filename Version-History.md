@@ -1,3 +1,7 @@
+### (Unreleased)
+* TS task 'Install Telnet client' removed. Use Test-NetConnection instead
+* 
+
 ### v2.0.0 (2017-10-23)
 * Update download script for VC++ libs: install 2008/2010/2012/2013/2017
 * ADK v.1709 (Build: 10.1.16299.15)
