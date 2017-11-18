@@ -1,6 +1,7 @@
 ### (Unreleased)
 * Removed TS task 'Install Telnet client'. Use Test-NetConnection instead
 * Removed dependency on Silverlight. Use WSUS for install it
+* Install Windows Management Framework 5.1 for Windows 8.1 images
 
 ### v2.0.0 (2017-10-23)
 * Update download script for VC++ libs: install 2008/2010/2012/2013/2017
