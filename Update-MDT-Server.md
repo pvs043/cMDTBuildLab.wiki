@@ -1,3 +1,8 @@
+Before first update set the PowerShellGallery as trusted repository:
+```powershell
+Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
+```
+
 * Remove current DSC configuration:
 ```powershell
 Remove-DscConfigurationDocument -Stage Current
