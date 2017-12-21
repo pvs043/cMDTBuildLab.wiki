@@ -15,8 +15,10 @@ Update-Module -Name cMDTBuildLab -Verbose
 ```
 * Uninstall old module versions:
 ```powershell
-    $Latest = Get-InstalledModule cMDTBuildLab
-    Get-InstalledModule cMDTBuildLab -AllVersions | ? {$_.Version -ne $Latest.Version} | Uninstall-Module
+    $Latest = Get-InstalledModule
+    foreach ($module in $Latest) {
+        Get-InstalledModule $module.Name -AllVersions | ? {$_.Version -ne $module.Version} | Uninstall-Module -Verbose
+    }
 ```
 * Remove E:\MDTBuildLab folder
 * Remove any **old versions** of prerequisites at E:\Source (ADK, SilverLight, etc). Follow up the [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Version-History) for actual changes
