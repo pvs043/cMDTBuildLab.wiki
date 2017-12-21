@@ -1,3 +1,6 @@
+### (Unreleased)
+* Update Microsoft Deployment Toolkit (6.3.8450.1000)
+
 ### v2.1.0 (2017-11-20)
 * Removed TS task for Install Telnet client (except Windows 7). Use Test-NetConnection instead
 * Removed dependency on Silverlight. Use WSUS for install it
