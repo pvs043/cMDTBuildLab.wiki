@@ -4,7 +4,7 @@ cMDTBuildPreReqs is a DscResource that enables download of prerequisites for MDT
 Available parameters:
 * <b>[Ensure]</b> - Present/Absent
 * <b>[DownloadPath]</b> - Download path for binaries
-* <b>[LTSBOnly]</b> - Yes/No (default: No). Use Yes for build Windows 10 1607 LTSB Images
+* <b>[LTSBOnly]</b> - Yes/No (default: No). Use Yes for download only Windows 10 1607 LTSB prereqs
 
 The DscResource will import applications according to the following principle:
 * Check if prerequisites exist in the DownloadPath
