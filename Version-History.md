@@ -1,6 +1,6 @@
 ### (Unreleased)
 * Update Microsoft Deployment Toolkit (6.3.8450.1000)
-* Update List of Removed Default Apps for Windows 10 1709
+* Update List of Removed Default Apps for Windows 10 Version 1709
 * Tested with latest Windows 10 Version 1709 ISO (December 2017)
 * Add parameter LTSBOnly to cMDTBuildPreReqs. Use Yes for download only Windows 10 1607 LTSB prereqs
 
