@@ -2,6 +2,7 @@
 * Update Microsoft Deployment Toolkit (6.3.8450.1000)
 * Update List of Removed Default Apps for Windows 10 Version 1709
 * Tested with latest Windows 10 Version 1709 ISO (December 2017)
+* Fix bugs at cMDTBuildTaskSequenceCustomize
 
 ### v2.1.0 (2017-11-20)
 * Removed TS task for Install Telnet client (except Windows 7). Use Test-NetConnection instead
