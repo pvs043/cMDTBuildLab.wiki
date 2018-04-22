@@ -1,10 +1,6 @@
 ### (Unreleased)
-* Change scripts for cusomize default layout:
-
-Don't forget to delete the folder E:\Source\Set-Startlayout before update the module
-* Fix issue with remove default Appx on Windows 10 (thanks to @FLeven):
-
-Don't forget to delete the folder E:\Source\Scripts before update the module
+* Change scripts for cusomize default layout: Don't forget to delete the folder E:\Source\Set-Startlayout before update the module
+* Fix issue with remove default Appx on Windows 10 (thanks to @FLeven): Don't forget to delete the folder E:\Source\Scripts before update the module
 
 ### v2.2.0 (2018-04-07)
 * Update Microsoft Deployment Toolkit (6.3.8450.1000)
