@@ -1,5 +1,5 @@
 ### (Unreleased)
-* Change scripts for cusomize default layout: Do not forget to delete the folder
+* Change scripts for cusomize default layout: Do not forget to delete the folder<br>
 E:\Source\Set-Startlayout before update the module
 * Fix issue with remove default Appx on Windows 10 (thanks to @FLeven): Do not forget to delete the folder E:\Source\Scripts before update the module
 
