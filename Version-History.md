@@ -2,6 +2,7 @@
 * Change scripts for cusomize default layout: Do not forget to delete the folder<br>
 E:\Source\Set-Startlayout before update the module
 * Fix issue with remove default Appx on Windows 10 (thanks to @FLeven): Do not forget to delete the folder E:\Source\Scripts before update the module
+* ADK v.1803 (Build: 10.1.17134.1). Do not forget uninstall ADK v.1709 before update the module
 
 ### v2.2.0 (2018-04-07)
 * Update Microsoft Deployment Toolkit (6.3.8450.1000)
