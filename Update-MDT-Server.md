@@ -7,8 +7,6 @@ Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
 ```powershell
 Remove-DscConfigurationDocument -Stage Current
 ```
-* Close deployment share MDTBuildLab at MDT console
-
 * Update module from PowerShell Gallery:
 ```powershell
 Update-Module -Name cMDTBuildLab -Verbose
@@ -20,6 +18,7 @@ Update-Module -Name cMDTBuildLab -Verbose
         Get-InstalledModule $module.Name -AllVersions | ? {$_.Version -ne $module.Version} | Uninstall-Module -Verbose
     }
 ```
+* Close deployment share MDTBuildLab at MDT console
 * Remove E:\MDTBuildLab folder
 * Remove any **old versions** of prerequisites at E:\Source (ADK, MDT, etc). Follow up the [Version History](https://github.com/pvs043/cMDTBuildLab/wiki/Version-History) for actual changes
 * Run [DSC configuration script](https://github.com/pvs043/cMDTBuildLab/wiki/Quick-Start) for build new MDT share
