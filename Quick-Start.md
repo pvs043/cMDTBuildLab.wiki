@@ -18,9 +18,9 @@ Requirements:
     Windows 7 with SP1 (April 2011)<br>
     Windows 8.1 (November 2014)<br>
     Windows 2012 R2 (November 2014)<br>
-    Windows 10 Version 1703 (March 2017)<br>
-    Windows 2016  (November 2016)<br>
-    Windows Server 1709 (September 2017)
+    Windows 10 Version 1803 (April 2018)<br>
+    Windows 2016  (February 2018)<br>
+    Windows Server 1803 (April 2018)
 
 ## Deploy
 
@@ -43,12 +43,12 @@ Requirements:
    * Windows10x64
    * Windows2012R2
    * Windows2016
-   * Windows1709<br><br>
+   * Windows1803<br><br>
    _Note: this is a full set of Windows images. If you want to build part of them, copy only needed._
 
 4. There are two Example deploy configurations:
    * "Deploy/Deploy_MDT_Server_ConfigurationData_Lite.psd1" for build only Windows 10 x86 Evaluation Edition
-   * "Deploy/Deploy_MDT_Server_ConfigurationData.psd1" for build full set of images (Windows 7 / 8.1 / 10 Enterprise Edition and Windows 2012 R2 / Windows 2016 Standard Edition / Windows Server 1709 Datacenter Edition)
+   * "Deploy/Deploy_MDT_Server_ConfigurationData.psd1" for build full set of images (Windows 7 / 8.1 / 10 Enterprise Edition and Windows 2012 R2 / Windows 2016 Standard Edition / Windows Server 1803 Datacenter Edition)
 
    Edit script<br>
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\Deploy_MDT_Server.ps1:
