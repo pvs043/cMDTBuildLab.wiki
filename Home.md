@@ -10,7 +10,7 @@ After deploy and configure MDT server you are ready for build this Windows Refer
 * Windows 10 x64/x86
 * Windows 2012 R2
 * Windows 2016
-* Windows Server 1709
+* Windows Server 1803
 
 See [Quick Start](https://github.com/pvs043/cMDTBuildLab/wiki/Quick-Start) page for step-by-step instructions.
 
