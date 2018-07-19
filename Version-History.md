@@ -4,6 +4,7 @@ E:\Source\Set-Startlayout before upgrade
 * Fix issue with remove default Appx on Windows 10 (thanks to @FLeven)
 * ADK v.1803 (Build: 10.1.17134.1). Do not forget uninstall ADK v.1709 before upgrade
 * Update list of removed default Appx for Windows 10 1803: Do not forget to delete the folder E:\Source\Scripts before upgrade
+* Bugfix: Delete default apps did not work
 
 ### v2.2.0 (2018-04-07)
 * Update Microsoft Deployment Toolkit (6.3.8450.1000)
