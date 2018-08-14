@@ -17,6 +17,8 @@ Available parameters:
 * <b>[OSFeatures]</b> - OS Features
 * <b>[Command]</b> - Command line for 'Run Command line' step
 * <b>[StartIn]</b> - Start directory for 'Run Command line' step
+* <b>[PSCommand]</b> - Command line for 'Run PowerShell Script' step
+* <b>[PSParameters]</b> - Parameters to Pass to PS Script
 * <b>[SelectionProfile]</b> - Selection profile for 'Apply Patches' step
 * <b>[PSDriveName]</b> - The PSDrive name for the MDT deployment share
 * <b>[PSDrivePath]</b> - The physical path to the MDT deployment share
