@@ -1,10 +1,11 @@
 ### (Unreleased)
-* Change scripts for cusomize default layout: Do not forget to delete the folder<br>
-E:\Source\Set-Startlayout before upgrade
-* Fix issue with remove default Appx on Windows 10 (thanks to @FLeven)
+* Change scripts for cusomize default layout: Do not forget to delete the folder E:\Source\Set-Startlayout before upgrade
+* Fix issue with remove default Appx on Windows 10. Thanks to @FLeven
 * ADK v.1803 (Build: 10.1.17134.1). Do not forget uninstall ADK v.1709 before upgrade
+* Update Windows Server Semi-Annual Channel to 1803
 * Update list of removed default Appx for Windows 10 1803: Do not forget to delete the folder E:\Source\Scripts before upgrade
-* Bugfix: Delete default apps for Windows 8.1/10 did not work
+* Bugfix: Delete default Windows 10 apps did not work
+* Added Run PowerShell Script function: close Issue #4. Thanks for @Statiek.
 
 ### v2.2.0 (2018-04-07)
 * Update Microsoft Deployment Toolkit (6.3.8450.1000)
