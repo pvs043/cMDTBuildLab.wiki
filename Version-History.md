@@ -1,4 +1,4 @@
-### v2.3.0 (Unreleased)
+### v2.3.0 (2018-08-18)
 * Change scripts for cusomize default layout: Do not forget to delete the folder E:\Source\Set-Startlayout before upgrade
 * Fix issue with remove default Appx on Windows 10. Thanks to @FLeven
 * ADK v.1803 (Build: 10.1.17134.1). Do not forget uninstall ADK v.1709 before upgrade
