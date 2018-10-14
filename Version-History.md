@@ -1,3 +1,6 @@
+### v.2.4.0 (Unreleased)
+* New version of the Servicing stack update for Windows 7 SP1 (KB3177467)
+
 ### v2.3.0 (2018-08-18)
 * Change scripts for cusomize default layout: Do not forget to delete the folder E:\Source\Set-Startlayout before upgrade
 * Fix issue with remove default Appx on Windows 10. Thanks to @FLeven
