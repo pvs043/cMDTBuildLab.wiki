@@ -20,6 +20,8 @@ On the server WU01 configure synchronization for required classes and product up
 
 3. Import [KB2775511](http://www.catalog.update.microsoft.com/Search.aspx?q=KB2775511) for Windows 7 x64/x86 to WSUS.
 
+4. Decline [Windows Malicious Software Removal Tool](https://support.microsoft.com/en-us/kb/890830).
+
 If you have amount of disk space, add Automatic Approvals Rule with above classes and products, approve it to All Computers.
 
 Another way: deploy clean (from ISO) Windows Virtual Machines at your infrastructure, connect it to WSUS server and run this script at WSUS:
@@ -29,4 +31,4 @@ Another way: deploy clean (from ISO) Windows Virtual Machines at your infrastruc
 ```
 This will be download and approve only needed actual updates.
 
-_Note:_ before start the script approve and accept the Licence Agreement for Internet Explorer 11, [Windows Malicious Software Removal Tool](https://support.microsoft.com/en-us/kb/890830) and Silverlight.
+_Note:_ before start the script approve and accept the Licence Agreement for Internet Explorer 11 and Silverlight.
