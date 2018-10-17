@@ -1,5 +1,6 @@
-### v.2.4.0 (Unreleased)
-* New version of the Servicing stack update for Windows 7 SP1 (KB3177467)
+### (Unreleased)
+* Update Servicing stack update for Windows 7 SP1 (KB3177467) to V2. Do not forget to delete KB3177467-x64 and KB3177467-x86 folders at E:\Source before upgrade
+* Update to WinPE v.1809 (Build: 10.1.17763.1). Do not forget uninstall previous version of ADK before upgrade and delete E:\Source\Windows Assessment and Deployment Kit folder
 
 ### v2.3.0 (2018-08-18)
 * Change scripts for cusomize default layout: Do not forget to delete the folder E:\Source\Set-Startlayout before upgrade
