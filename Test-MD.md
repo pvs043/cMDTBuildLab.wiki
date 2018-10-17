@@ -1,6 +1,6 @@
 |Git Master|Git Dev|
 |:------:|:------:|
-|[![Build status][appveyor-badge-master]][appveyor-badge-master]|[![Build status][appveyor-badge-dev]][appveyor-build-dev]
+|[![Build status][appveyor-badge-master]][appveyor-build-master]|[![Build status][appveyor-badge-dev]][appveyor-build-dev]
 
 [appveyor-badge-master]: https://ci.appveyor.com/api/projects/status/h8qth51otb888a7v?branch=master&svg=true
 [appveyor-build-master]: https://ci.appveyor.com/project/pvs043/cmdtbuildlab/branch/master?fullLog=true
