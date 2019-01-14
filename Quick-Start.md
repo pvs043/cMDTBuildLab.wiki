@@ -9,7 +9,7 @@ Recommendations:
 * Windows Update Server (WSUS): WU01 (Windows 2012 R2 or above)
 
 Requirements:
-* Deployment server: MDT01 (Windows 2012 R2 + WMF 5.1 or Windows 2016)<br>
+* Deployment server: MDT01 (Windows 2012 R2 + WMF 5.1 or Windows 2016/2019)<br>
     Disk C: - System<br>
     Disk E: - DATA<br>
     (Disk D: is used for Temp in Azure or Virtual DVD for on-premise deploy)
@@ -19,8 +19,8 @@ Requirements:
     Windows 8.1 (November 2014)<br>
     Windows 2012 R2 (November 2014)<br>
     Windows 10 Version 1803 (April 2018)<br>
-    Windows 2016  (February 2018)<br>
-    Windows Server 1803 (April 2018)
+    Windows 2016 (February 2018)<br>
+    Windows 2019 (November 2018)
 
 ## Deploy
 
@@ -37,13 +37,13 @@ Requirements:
    Create subfolders under "E:\Source" and copy content from official Windows ISO to it:
    * Windows7x86
    * Windows7x64
-   * Windows81x86
-   * Windows81x64
+   * Windows81x86 (optional)
+   * Windows81x64 (optional)
    * Windows10x86
    * Windows10x64
-   * Windows2012R2
+   * Windows2012R2 (optional)
    * Windows2016
-   * Windows1803<br><br>
+   * Windows2019<br><br>
    _Note: this is a full set of Windows images. If you want to build part of them, copy only needed._
 
 4. There are two Example deploy configurations:
