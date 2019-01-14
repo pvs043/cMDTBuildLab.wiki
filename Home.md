@@ -6,11 +6,11 @@ Why PowerShell DSC? This solution is a **full automatic** - on Premise or Azure.
 
 After deploy and configure MDT server you are ready for build this Windows Reference Images:
 * Windows 7 x64/x86
-* Windows 8.1 x64/x86
+* Windows 8.1 x64/x86 (archived)
 * Windows 10 x64/x86
-* Windows 2012 R2
+* Windows 2012 R2 (archived)
 * Windows 2016
-* Windows Server 1803
+* Windows 2019
 
 See [Quick Start](https://github.com/pvs043/cMDTBuildLab/wiki/Quick-Start) page for step-by-step instructions.
 
