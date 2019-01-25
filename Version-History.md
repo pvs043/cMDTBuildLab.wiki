@@ -3,6 +3,7 @@
 * Update to WinPE v.1809 (Build: 10.1.17763.1). Do not forget uninstall previous version of ADK before upgrade and delete E:\Source\Windows Assessment and Deployment Kit folder
 * Rename E:\Source\Microsoft Deployment Toolkit to E:\Source\MDT
 * Add support for Windows 2019
+* Use script by @NickolajA for remove default Windows 10 apps
 
 ### v2.3.0 (2018-08-18)
 * Change scripts for cusomize default layout: Do not forget to delete the folder E:\Source\Set-Startlayout before upgrade
