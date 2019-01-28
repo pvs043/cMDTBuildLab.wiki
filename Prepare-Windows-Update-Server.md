@@ -14,9 +14,10 @@ On the server WU01 configure synchronization for required classes and product up
     * Develeper Tools, Runtimes, and Redistributables (all sections)
     * Windows 10
     * Windows 7
-    * Windows 8.1
-    * Windows Server 2012 R2
+    * Windows 8.1 (optional)
+    * Windows Server 2012 R2 (optional)
     * Windows Server 2016
+    * Windows Server 2019
 
 3. Import [KB2775511](http://www.catalog.update.microsoft.com/Search.aspx?q=KB2775511) for Windows 7 x64/x86 to WSUS.
 
