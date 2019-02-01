@@ -7,7 +7,9 @@ Available parameters:
 * <b>[Path]</b> - MDT folder for Task Sequence
 * <b>[OSName]</b> - MDT path and name for OS image, imported with cMDTBuildOperatingSystem resource
 * <b>[Template]</b> - Client.xml / Server.xml
+* <b>[Comments]</b> - Optional comments
 * <b>[ID]</b> - Task Sequence ID
+* <b>[Owner]</b> - Optional Owner name
 * <b>[OrgName]</b> - Organization Name of Windows Reference Image
 * <b>[PSDriveName]</b> - The PSDrive name for the MDT deployment share
 * <b>[PSDrivePath]</b> - The physical path to the MDT deployment share
