@@ -6,6 +6,7 @@
 * Add support for Windows 2019
 * Use script by @NickolajA for remove default Windows 10 apps
 * Add TargetPath parameter to cMDTBuildCustomize class. Do not forget change Deploy_MDT_Server.ps1 script
+* Support for importing custom images at cMDTBuildOperatingSystem
 
 ### v2.3.0 (2018-08-18)
 * Change scripts for cusomize default layout: Do not forget to delete the folder E:\Source\Set-Startlayout before upgrade
