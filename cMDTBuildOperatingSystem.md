@@ -6,6 +6,7 @@ Available parameters:
 * <b>[Name]</b> - Name
 * <b>[Path]</b> - MDT path
 * <b>[SourcePath]</b> - Source path to content of Windows ISO distribution
+* <b>[CustomImage]</b> - $false/$true. If true, import latest wim from [SourcePath]
 * <b>[PSDriveName]</b> - The PSDrive name for the MDT deployment share
 * <b>[PSDrivePath]</b> - The physical path to the MDT deployment share
 
