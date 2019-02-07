@@ -1,3 +1,6 @@
+### Unreleased
+* Add CreateISOx64 parameter for cMDTBuildUpdateBootImage resource. Default is false
+
 ### v2.4.0 (2019-02-02)
 * Update Servicing stack update for Windows 7 SP1 (KB3177467) to V2. Do not forget to delete KB3177467-x64 and KB3177467-x86 folders at E:\Source before upgrade
 * Update to WinPE v.1809 (Build: 10.1.17763.1). Do not forget uninstall previous version of ADK before upgrade and delete E:\Source\Windows Assessment and Deployment Kit folder
