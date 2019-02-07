@@ -8,6 +8,7 @@ Available parameters:
 * <b>[ExtraDirectory]</b> - Extra Directory to add in WinPE
 * <b>[BackgroundFile]</b> - WinPE Background picture
 * <b>[LiteTouchWIMDescription]</b> - WinPE image description
+* <b>[CreateISOx64]</b> - Enable Boot-x64 ISO. Default is false
 
 The DscResource will import applications according to the following principle:
 * Verify if the boot image exist in MDT, and if determine version
