@@ -16,8 +16,8 @@ Requirements:
 * Hyper-V Host: HV01 (Windows 2012 R2 or above)
 * Original media (ISO) images:<br>
     Windows 7 with SP1 (April 2011)<br>
-    Windows 8.1 (November 2014)<br>
-    Windows 2012 R2 (November 2014)<br>
+    Windows 8.1 (November 2014) - optional<br>
+    Windows 2012 R2 (November 2014) - optional<br>
     Windows 10 Version 1809 (November 2018)<br>
     Windows 2016 (February 2018)<br>
     Windows 2019 (November 2018)
