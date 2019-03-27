@@ -1,6 +1,7 @@
 ### Unreleased
 * Edit documentation - remove Windows 8.1/2012 R2 deployment description. Windows 7 SP1 Deployment is still available for very old systems
 * Remove Windows 8.1 desktop customization from code and prerequisites
+* Remove WMF 5.1 from prerequisites
 
 ### v.2.5.0 (2019-03-21)
 * Add CreateISOx64 parameter for cMDTBuildUpdateBootImage resource. Default is false
