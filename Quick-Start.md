@@ -16,8 +16,6 @@ Requirements:
 * Hyper-V Host: HV01 (Windows 2012 R2 or above)
 * Original media (ISO) images:<br>
     Windows 7 with SP1 (April 2011)<br>
-    Windows 8.1 (November 2014) - optional<br>
-    Windows 2012 R2 (November 2014) - optional<br>
     Windows 10 Version 1809 (November 2018)<br>
     Windows 2016 (February 2018)<br>
     Windows 2019 (November 2018)
@@ -37,18 +35,15 @@ Requirements:
    Create subfolders under "E:\Source" and copy content from official Windows ISO to it:
    * Windows7x86
    * Windows7x64
-   * Windows81x86 (optional)
-   * Windows81x64 (optional)
    * Windows10x86
    * Windows10x64
-   * Windows2012R2 (optional)
    * Windows2016
    * Windows2019<br><br>
    _Note: this is a full set of Windows images. If you want to build part of them, copy only needed._
 
 4. There are two Example deploy configurations:
    * "Deploy/Deploy_MDT_Server_ConfigurationData_Lite.psd1" for build only Windows 10 x86 Evaluation Edition
-   * "Deploy/Deploy_MDT_Server_ConfigurationData.psd1" for build full set of images (Windows 7 / 8.1 / 10 Enterprise Edition and Windows 2012 R2 / Windows 2016 Standard Edition / Windows 2019 Standard Edition)
+   * "Deploy/Deploy_MDT_Server_ConfigurationData.psd1" for build full set of images (Windows 7 / 10 Enterprise Edition and  / Windows 2016 Standard Edition / Windows 2019 Standard Edition)
 
    Edit script<br>
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\Deploy_MDT_Server.ps1:
@@ -90,7 +85,7 @@ Requirements:
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\Deploy_MDT_Server.ps1<br>
    **Create Checkpoint for your MDT Server virtual machine.**
 
-7. Press F5 to run the script, enter password for local MDT account. The install process will take approximately one hour (depending on internet capacity and virtualization hardware). The server will reboot ones during installing.
+7. Press F5 to run the script, enter password for MDT account. The install process will take approximately one hour (depending on internet capacity and virtualization hardware). The server will reboot ones during installing.
 
    You will be able to see results of installing, having executed the command
       ```powershell
