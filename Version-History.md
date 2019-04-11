@@ -2,6 +2,8 @@
 * Edit documentation - remove Windows 8.1/2012 R2 deployment description. Windows 7 SP1 Deployment is still available for very old systems
 * Remove Windows 8.1 desktop customization from code and prerequisites
 * Remove WMF 5.1 from prerequisites
+* Update download URLs for MDT
+* Tested with latest Windows 10 Version 1809 and Windows 2019 (April 2019)
 
 ### v.2.5.0 (2019-03-21)
 * Add CreateISOx64 parameter for cMDTBuildUpdateBootImage resource. Default is false
