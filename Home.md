@@ -6,9 +6,7 @@ Why PowerShell DSC? This solution is a **full automatic**. One PS module used fo
 
 After deploy and configure MDT server you are ready for build this Windows Reference Images:
 * Windows 7 x64/x86
-* Windows 8.1 x64/x86 (archived)
 * Windows 10 x64/x86
-* Windows 2012 R2 (archived)
 * Windows 2016
 * Windows 2019
 
