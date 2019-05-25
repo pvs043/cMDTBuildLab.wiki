@@ -3,7 +3,7 @@
 * Remove Windows 8.1 desktop customization from code and prerequisites
 * Remove WMF 5.1 from prerequisites
 * Update download URLs for MDT
-* Tested with latest Windows 10 Version 1903 and Windows 2019 (May 2019)
+* Tested with latest Windows 10 Version 1903 (May 2019) and Windows 2019
 
 ### v.2.5.0 (2019-03-21)
 * Add CreateISOx64 parameter for cMDTBuildUpdateBootImage resource. Default is false
