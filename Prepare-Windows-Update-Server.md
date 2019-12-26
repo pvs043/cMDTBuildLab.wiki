@@ -14,8 +14,6 @@ On the server WU01 configure synchronization for required classes and product up
     * Develeper Tools, Runtimes, and Redistributables (all sections)
     * Windows 10
     * Windows 7
-    * Windows 8.1 (optional)
-    * Windows Server 2012 R2 (optional)
     * Windows Server 2016
     * Windows Server 2019
 
