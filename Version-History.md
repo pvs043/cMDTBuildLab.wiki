@@ -4,8 +4,8 @@
 * Remove WMF 5.1 from prerequisites
 * Remove Servicing stack update for Windows 7 SP1 from prerequisites
 * Update download URLs for MDT
-* Update ADK (v.1903)
-* Tested with latest Windows 10 Version 1903 (May 2019) and Windows Server 2019
+* Update ADK (v.2004)
+* Tested with latest Windows 10 Version 2004 (May 2020) and Windows Server 2019
 
 ### v.2.5.0 (2019-03-21)
 * Add CreateISOx64 parameter for cMDTBuildUpdateBootImage resource. Default is false
