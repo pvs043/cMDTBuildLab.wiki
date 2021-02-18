@@ -5,7 +5,6 @@ Why MDT? See [The battle begins - Building the perfect reference image for Confi
 Why PowerShell DSC? This solution is a **full automatic**. One PS module used for build MDT service "from scratch".
 
 After deploy and configure MDT server you are ready for build this Windows Reference Images:
-* Windows 7 x64/x86
 * Windows 10 x64/x86
 * Windows 2016
 * Windows 2019
