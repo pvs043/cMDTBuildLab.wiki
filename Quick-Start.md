@@ -15,8 +15,7 @@ Requirements:
     (Disk D: is used for Virtual DVD)
 * Hyper-V Host: HV01 (Windows 2012 R2 or above)
 * Original media (ISO) images:<br>
-    Windows 7 with SP1 (April 2011)<br>
-    Windows 10 Version 1809 (November 2018)<br>
+    Windows 10 1607 or above<br>
     Windows 2016 (February 2018)<br>
     Windows 2019 (November 2018)
 
@@ -33,8 +32,6 @@ Requirements:
 3. Use Deploy/Import-ISO.ps1 script for automation<br>
    -or-<br>
    Create subfolders under "E:\Source" and copy content from official Windows ISO to it:
-   * Windows7x86
-   * Windows7x64
    * Windows10x86
    * Windows10x64
    * Windows2016
@@ -43,7 +40,7 @@ Requirements:
 
 4. There are two Example deploy configurations:
    * "Deploy/Deploy_MDT_Server_ConfigurationData_Lite.psd1" for build only Windows 10 x86 Evaluation Edition
-   * "Deploy/Deploy_MDT_Server_ConfigurationData.psd1" for build full set of images (Windows 7/10 Enterprise Edition and Windows 2016/2019 Standard Edition)
+   * "Deploy/Deploy_MDT_Server_ConfigurationData.psd1" for build full set of images (Windows 10 and Windows 2016/2019)
 
    Edit script<br>
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\Deploy_MDT_Server.ps1:
@@ -63,7 +60,7 @@ Requirements:
                 OSName   = "Windows 10\Windows 10 Enterprise Evaluation in Windows 10 x86 install.wim"
    ```
 
-5. Run Powershell ISE as Administrator and edit CustomizeIniFiles section at file<br>
+5. Run Powershell ISE or VSCode as Administrator and edit CustomizeIniFiles section at file<br>
    C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\Deploy_MDT_Server_ConfigurationData.psd1<br>
    for your WSUS configuration:
 
