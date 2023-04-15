@@ -2,6 +2,7 @@
 * Remove Windows 7/8.1/2012R2 deployments and prerequisites
 * Update download URLs for MDT
 * Update ADK (v.2004)
+* Update VC++ prerequires (VC++ 2022)
 
 ### v.2.5.0 (2019-03-21)
 * Add CreateISOx64 parameter for cMDTBuildUpdateBootImage resource. Default is false
