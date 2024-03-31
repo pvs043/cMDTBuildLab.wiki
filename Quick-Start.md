@@ -26,7 +26,7 @@ Requirements:
    ```
    (modules xSmbShare and cNtfsAccessControl will be installed automatically)
 
-2. Copy deployment scripts from %ProgramFiles\WindowsPowerShell\Modules\cMDTBuildLab\<Version>\Deploy to C:\Scripts
+2. Copy deployment scripts from %ProgramFiles\WindowsPowerShell\Modules\cMDTBuildLab\\<Version>\Deploy to C:\Scripts
 
 3. Create a source directory E:\Source on MDT server. If you use another driveletter and path you need to edit the configuration file (Deploy_MDT_Server_ConfigurationData.psd1)
 
