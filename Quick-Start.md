@@ -16,7 +16,6 @@ Requirements:
 * Hyper-V Host: HV01 (Windows 2012 R2 or above)
 * Original media (ISO) images:<br>
     Windows 10 1607 or above<br>
-    Windows 2016 (February 2018)<br>
     Windows 2019 (November 2018)
 
 ## Deploy
@@ -27,26 +26,27 @@ Requirements:
    ```
    (modules xSmbShare and cNtfsAccessControl will be installed automatically)
 
-2. Create a source directory E:\Source on MDT server. If you use another driveletter and path you need to edit the configuration file (Deploy/Deploy_MDT_Server_ConfigurationData.psd1)
+2. Copy deployment scripts from %ProgramFiles\WindowsPowerShell\Modules\cMDTBuildLab\<Version>\Deploy to C:\Scripts
 
-3. Use Deploy/Import-ISO.ps1 script for automation<br>
+3. Create a source directory E:\Source on MDT server. If you use another driveletter and path you need to edit the configuration file (Deploy_MDT_Server_ConfigurationData.psd1)
+
+4. Use Import-ISO.ps1 script for automation<br>
    -or-<br>
    Create subfolders under "E:\Source" and copy content from official Windows ISO to it:
    * Windows10x86
    * Windows10x64
-   * Windows2016
    * Windows2019<br><br>
    _Note: this is a full set of Windows images. If you want to build part of them, copy only needed._
 
-4. There are two Example deploy configurations:
-   * "Deploy/Deploy_MDT_Server_ConfigurationData_Lite.psd1" for build only Windows 10 x86 Evaluation Edition
-   * "Deploy/Deploy_MDT_Server_ConfigurationData.psd1" for build full set of images (Windows 10 and Windows 2016/2019)
+5. There are two Example deploy configurations:
+   * "Deploy_MDT_Server_ConfigurationData_Lite.psd1" for build only Windows 10 x64 Evaluation Edition
+   * "Deploy_MDT_Server_ConfigurationData.psd1" for build full set of images (Windows 10 and Windows 2019)
 
    Edit script<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\Deploy_MDT_Server.ps1:
+   C:\Scripts\Deploy_MDT_Server.ps1:
    ```powershell
    #Get configuration data
-   #$ConfigurationData = Invoke-Expression (Get-Content -Path "$PSScriptRoot\Deploy_MDT_Server_ConfigurationData_Lite.psd1" -Raw) # Only Windows 10 x86 Evaluation
+   #$ConfigurationData = Invoke-Expression (Get-Content -Path "$PSScriptRoot\Deploy_MDT_Server_ConfigurationData_Lite.psd1" -Raw) # Only Windows 10 x64 Evaluation
    $ConfigurationData = Invoke-Expression (Get-Content -Path "$PSScriptRoot\Deploy_MDT_Server_ConfigurationData.psd1" -Raw)       # Full
    ```
 
@@ -55,13 +55,13 @@ Requirements:
         #Task sqeuences; are dependent on imported Operating system and Applications in MDT
         TaskSequences   = @(
             @{
-                Name     = "Windows 10 x86"
+                Name     = "Windows 10 x64"
                 Path     = "Windows 10"
-                OSName   = "Windows 10\Windows 10 Enterprise Evaluation in Windows 10 x86 install.wim"
+                OSName   = "Windows 10\Windows 10 Enterprise Evaluation in Windows 10 x64 install.wim"
    ```
 
-5. Run Powershell ISE or VSCode as Administrator and edit CustomizeIniFiles section at file<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\Deploy_MDT_Server_ConfigurationData.psd1<br>
+6. Run Powershell ISE or VSCode as Administrator and edit CustomizeIniFiles section at file<br>
+   C:\Scripts\Deploy_MDT_Server_ConfigurationData.psd1<br>
    for your WSUS configuration:
 
    ``` cmd
@@ -70,7 +70,7 @@ Requirements:
            Name                 = "CustomSettingsIni"
            Path                 = "\Control\CustomSettings.ini"
            Company              = "My Build Lab"
-           TimeZoneName         = "Ekaterinburg Standard Time"
+           TimeZoneName         = "Russian Standard Time"
            WSUSServer           = "http://WU01.build.lab:8530"
            UserLocale           = "ru-RU"
            KeyboardLocale       = "en-US;ru-RU"
@@ -78,30 +78,30 @@ Requirements:
    )
    ```
 
-6. Open file<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\Deploy_MDT_Server.ps1<br>
+7. Open file<br>
+   C:\Scripts\Deploy_MDT_Server.ps1<br>
    **Create Checkpoint for your MDT Server virtual machine.**
 
-7. Press F5 to run the script, enter password for MDT account. The install process will take approximately one hour (depending on internet capacity and virtualization hardware). The server will reboot ones during installing.
+8. Press F5 to run the script, enter password for MDT account. The install process will take approximately one hour (depending on internet capacity and virtualization hardware). The server will reboot ones during installing.
 
    You will be able to see results of installing, having executed the command
       ```powershell
       Get-DscConfigurationStatus -All
       ```
 
-8. Check and enable WinRM on Hyper-V host:
+9. Check and enable WinRM on Hyper-V host:
    ``` cmd
    winrm quickconfig
    ```
 
-9. Open file<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\ImageFactoryV3.xml<br>
+10. Open file<br>
+   C:\Scripts\ImageFactoryV3.xml<br>
    and edit your Hyper-V host settings.
 
-10. In MDT console copy needed for build Task Sequences to REF subfolder.
+11. In MDT console copy needed for build Task Sequences to REF subfolder.
 
-11. Run script<br>
-   C:\Program Files\WindowsPowerShell\Modules\cMDTBuldLab\\_version_\Deploy\ImageFactoryV3-Build.ps1<br>
+12. Run script<br>
+   C:\Scripts\ImageFactoryV3-Build.ps1<br>
    for start build process. You can see job status with command:
       ```powershell
       Get-Job
