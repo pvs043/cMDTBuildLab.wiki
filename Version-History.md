@@ -3,6 +3,7 @@
 * Update download URLs for MDT
 * Update ADK (v.2004)
 * Update VC++ prerequisites (VC++ 2022)
+* Disable UEFI disk format at reference VM
 
 ### v.2.5.0 (2019-03-21)
 * Add CreateISOx64 parameter for cMDTBuildUpdateBootImage resource. Default is false
