@@ -5,6 +5,7 @@
 * Update ADK (v.2004)
 * Download ADK installers (cMDTBuildLabPrereqs)
 * Update VC++ prerequisites (VC++ 2022)
+* New design for AppVeyor tests
 
 ### v.2.5.0 (2019-03-21)
 * Add CreateISOx64 parameter for cMDTBuildUpdateBootImage resource. Default is false
