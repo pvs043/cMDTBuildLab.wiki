@@ -1,9 +1,10 @@
 ### Unreleased
 * Remove Windows 7/8.1/2012R2 deployments and prerequisites
 * Update download URLs for MDT
+* Add MDT Hotfix KB4564442 (Build: 6.3.8456.1001)
 * Update ADK (v.2004)
+* Download ADK installers (cMDTBuildLabPrereqs)
 * Update VC++ prerequisites (VC++ 2022)
-* Disable UEFI disk format at reference VM
 
 ### v.2.5.0 (2019-03-21)
 * Add CreateISOx64 parameter for cMDTBuildUpdateBootImage resource. Default is false
