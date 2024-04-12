@@ -9,11 +9,11 @@ Recommendations:
 * Windows Update Server (WSUS): WU01 (Windows 2012 R2 or above)
 
 Requirements:
-* Deployment server: MDT01 (Windows 2012 R2 + WMF 5.1 or Windows 2016/2019)<br>
+* Deployment server: MDT01 (Windows 2016/2019)<br>
     Disk C: - System<br>
     Disk E: - DATA<br>
     (Disk D: is used for Virtual DVD)
-* Hyper-V Host: HV01 (Windows 2012 R2 or above)
+* Hyper-V Host: HV01 (Windows 2016 or above)
 * Original media (ISO) images:<br>
     Windows 10 1607 or above<br>
     Windows 2019 (November 2018)
