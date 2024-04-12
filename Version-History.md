@@ -1,4 +1,4 @@
-### Unreleased
+### v.3.0.0 (2024-04-12)
 * Remove Windows 7/8.1/2012R2 deployments and prerequisites
 * Update download URLs for MDT
 * Add MDT Hotfix KB4564442 (Build: 6.3.8456.1001)
